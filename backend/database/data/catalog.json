@@ -1,0 +1,388 @@
+{
+ "gallery": [
+  {
+   "id": "commercial-equipment",
+   "title": "Commercial refrigeration equipment",
+   "category": "Products",
+   "caption": "Display chiller, water cooler, chest freezer and modular cold room.",
+   "image": "asset:catalog-campaign.webp",
+   "alt": "Illustrative line-up of commercial refrigeration equipment",
+   "status": "Published",
+   "featured": true
+  },
+  {
+   "id": "puf-panel-room",
+   "title": "PUF-panel room and evaporator",
+   "category": "Projects",
+   "caption": "A modular insulated room with its refrigeration unit mounted above the door.",
+   "image": "asset:hero-studio.webp",
+   "alt": "Illustrative modular PUF-panel cold room",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "cooling-equipment",
+   "title": "Commercial cooling equipment",
+   "category": "Facility",
+   "caption": "Refrigeration units serving a temperature-controlled warehouse.",
+   "image": "asset:hero.webp",
+   "alt": "Illustrative industrial refrigeration units in a warehouse",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "maintenance-activity",
+   "title": "Maintenance activity",
+   "category": "Service",
+   "caption": "Checking pressures and components during a service visit.",
+   "image": "asset:service-motion.webp",
+   "alt": "Illustrative technician inspecting refrigeration equipment",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "stainless-finish",
+   "title": "Stainless-steel cabinet detail",
+   "category": "Products",
+   "caption": "Brushed stainless finish and full-length handle.",
+   "image": "asset:quote-detail.webp",
+   "alt": "Illustrative close-up of a stainless-steel refrigerator handle",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "equipment-range",
+   "title": "Equipment range",
+   "category": "Products",
+   "caption": "Coolers, cold room, freezer, mortuary chamber, display, dispenser and condensing unit.",
+   "image": "asset:products.webp",
+   "alt": "Illustrative grid of refrigeration and water-cooling equipment",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "engineering-team",
+   "title": "Engineering at work",
+   "category": "Facility",
+   "caption": "Engineers reviewing a refrigeration assembly.",
+   "image": "asset:career-team.webp",
+   "alt": "Illustrative engineers inspecting refrigeration components",
+   "status": "Published",
+   "featured": false
+  }
+ ],
+ "careers": [
+  {
+   "id": "refrigeration-service-engineer",
+   "title": "Refrigeration Service Engineer",
+   "department": "Service",
+   "level": "2–6 years",
+   "experience": "2–6 years",
+   "location": "Delhi NCR",
+   "type": "Full-time",
+   "summary": "Handle service and maintenance calls, troubleshooting and reporting.",
+   "description": "You will attend service and maintenance calls, find the fault, fix it or plan the fix, and report what you did.",
+   "skills": [
+    "Service and maintenance calls",
+    "Troubleshooting",
+    "Service reporting"
+   ],
+   "status": "Published"
+  },
+  {
+   "id": "project-engineer-cold-rooms",
+   "title": "Project Engineer – Cold Rooms",
+   "department": "Projects",
+   "level": "3–8 years",
+   "experience": "3–8 years",
+   "location": "India-wide travel",
+   "type": "Full-time",
+   "summary": "Coordinate on-site assembly, commissioning and handover.",
+   "description": "You will coordinate cold-room projects on site, from assembly through commissioning and handover to the customer.",
+   "skills": [
+    "On-site assembly",
+    "Commissioning",
+    "Customer handover"
+   ],
+   "status": "Published"
+  },
+  {
+   "id": "sales-executive-refrigeration",
+   "title": "Sales Executive – Commercial Refrigeration",
+   "department": "Sales",
+   "level": "1–5 years",
+   "experience": "1–5 years",
+   "location": "Delhi / Lucknow / Jaipur",
+   "type": "Full-time",
+   "summary": "Develop institutional and dealer sales, quotations and order follow-up.",
+   "description": "You will build institutional and dealer business, prepare quotations and follow orders through.",
+   "skills": [
+    "Institutional and dealer sales",
+    "Quotations",
+    "Order follow-up"
+   ],
+   "status": "Published"
+  },
+  {
+   "id": "production-technician",
+   "title": "Production Technician",
+   "department": "Production",
+   "level": "0–3 years",
+   "experience": "0–3 years",
+   "location": "New Delhi",
+   "type": "Full-time",
+   "summary": "Fabrication, foaming, assembly and production testing.",
+   "description": "You will work on the production floor across fabrication, panel foaming, equipment assembly and testing.",
+   "skills": [
+    "Fabrication and foaming",
+    "Assembly",
+    "Production testing"
+   ],
+   "status": "Published"
+  },
+  {
+   "id": "graduate-trainee-refrigeration",
+   "title": "Graduate Trainee – Refrigeration",
+   "department": "Engineering",
+   "level": "Fresher",
+   "experience": "Fresher",
+   "location": "New Delhi",
+   "type": "Trainee",
+   "summary": "A 12-month design, production and service programme for diploma and B.Tech candidates.",
+   "description": "A 12-month programme that rotates through design, production and service, for diploma and B.Tech candidates.",
+   "skills": [
+    "Diploma or B.Tech",
+    "Design, production and service rotation",
+    "12-month programme"
+   ],
+   "status": "Published"
+  }
+ ],
+ "products": [
+  {
+   "id": "water-coolers",
+   "name": "Water Coolers",
+   "tag": "Institutional drinking water",
+   "application": "Education & workplaces",
+   "desc": "Coolstar storage coolers, remote chillers and accessible drinking-water stations for schools, factories, hospitals, offices and railway stations.",
+   "features": [
+    "Storage 20–400 L; storage models cool 10–225 L/h",
+    "SS 304 water tank",
+    "PUF or Thermocol insulated cabinet",
+    "Compressors designed for hot ambient conditions",
+    "Optional purification and moulded drip tray",
+    "230 V, 50 Hz, single phase"
+   ],
+   "idx": 0,
+   "status": "Published",
+   "updatedAt": null
+  },
+  {
+   "id": "ro-uv-water-coolers",
+   "name": "RO + UV Water Coolers",
+   "tag": "Purified chilled water",
+   "application": "Education & workplaces",
+   "desc": "Gen-Next series with refrigeration and a seven-stage RO/UV treatment assembly in one enclosure, for institutions and commercial sites.",
+   "features": [
+    "40–150 LPH cooling with 80–150 L storage",
+    "51–150 LPH purified output",
+    "Seven treatment stages with an 8 W UV lamp",
+    "Automatic membrane flushing",
+    "Powder-coated steel or SS 304 cabinet",
+    "Optional alkaline, copper or zinc filters"
+   ],
+   "idx": 1,
+   "status": "Published",
+   "updatedAt": null
+  },
+  {
+   "id": "cold-rooms",
+   "name": "Cold Rooms",
+   "tag": "Modular cold and freezer rooms",
+   "application": "Food & cold chain",
+   "desc": "Insulated interlocking PUF panels, refrigeration assemblies and controls, sized to your storage temperature, product load and access frequency.",
+   "features": [
+    "Cam-lock PUF modules with options for future expansion",
+    "Reciprocating, scroll or rack-based refrigeration",
+    "Digital temperature monitoring",
+    "Heated freezer doors and strip curtains",
+    "Medium and low temperature systems",
+    "Installation and commissioning by Climatrol"
+   ],
+   "idx": 2,
+   "status": "Published",
+   "updatedAt": null
+  },
+  {
+   "id": "deep-freezers",
+   "name": "Deep Freezers",
+   "tag": "Chest and convertible freezers",
+   "application": "Food & cold chain",
+   "desc": "Solid or glass lid chest freezers for frozen storage and retail display, with convertible refrigeration and freezing modes.",
+   "features": [
+    "Catalogue range 90–750 L",
+    "R290 refrigerant",
+    "Tropical-duty hermetically sealed compressor",
+    "Adjustable thermostat",
+    "Lockable lids and storage baskets",
+    "PPGI cabinet on listed CCHTF models"
+   ],
+   "idx": 3,
+   "status": "Published",
+   "updatedAt": null
+  },
+  {
+   "id": "mortuary-systems",
+   "name": "Mortuary Systems",
+   "tag": "Healthcare and forensic refrigeration",
+   "application": "Healthcare",
+   "desc": "Stainless-steel mortuary refrigeration for hospitals, medical colleges, forensic laboratories and municipal mortuaries.",
+   "features": [
+    "2, 4, 6 or 8 body configurations",
+    "+2 °C to +6 °C standard, with a −20 °C alternative",
+    "SS 304 chamber and roller trays",
+    "Digital temperature controller and alarm",
+    "Optional standby refrigeration"
+   ],
+   "idx": 4,
+   "status": "Published",
+   "updatedAt": null
+  },
+  {
+   "id": "visi-coolers",
+   "name": "Visi Coolers",
+   "tag": "Glass-door display chillers",
+   "application": "Retail & hospitality",
+   "desc": "Vertical display chillers for beverages, dairy and packaged food, with glass doors, lighting, air circulation and defrost.",
+   "features": [
+    "Catalogue capacity 210–1,500 L",
+    "+2 °C to +8 °C",
+    "Toughened glass with illuminated branding area",
+    "Adjustable shelves, thermostat and door lock",
+    "230 V, 50 Hz, single phase"
+   ],
+   "idx": 5,
+   "status": "Published",
+   "updatedAt": null
+  },
+  {
+   "id": "water-dispensers",
+   "name": "Water Dispensers",
+   "tag": "Hot, cold and normal water",
+   "application": "Retail & hospitality",
+   "desc": "Floor-standing and tabletop dispensers with compressor cooling and a separate heating tank for offices, clinics, showrooms and receptions.",
+   "features": [
+    "Heating 5 LPH, below 95 °C",
+    "Cooling below 15 °C on catalogue models",
+    "Stainless-steel tank and removable drip tray",
+    "220–240 V, 50/60 Hz, R134a",
+    "Optional cabinet storage"
+   ],
+   "idx": 6,
+   "status": "Published",
+   "updatedAt": null
+  }
+ ],
+ "blogs": [
+  {
+   "id": "choosing-the-right-cold-room",
+   "title": "Choosing an appropriate cold-room size",
+   "category": "Cold chain",
+   "desc": "Floor area alone does not decide refrigeration capacity. These are the load factors to bring to your engineer.",
+   "image": 1,
+   "minutes": 5,
+   "date": "2026-08-12",
+   "sections": [
+    [
+     "Footprint is not capacity",
+     "A cold room’s floor area does not, on its own, tell you how much refrigeration it needs. An engineering calculation looks at what goes in, how much of it, how often the door opens and how hot the surroundings are."
+    ],
+    [
+     "Know what comes through the door",
+     "Record the temperature of incoming goods and your daily throughput. Holding stock that is already cold and actively cooling warm goods are very different loads."
+    ],
+    [
+     "Plan for the condenser and the summer",
+     "Look at the heat around the installed condenser, the ventilation available and peak seasonal temperatures before selecting the refrigeration system."
+    ],
+    [
+     "Match insulation to the set point",
+     "Insulation is chosen for the target room temperature. As examples only, a typical chiller may use 60 mm panels and a freezer with heated door frames 100 mm. These are not universal design rules."
+    ]
+   ],
+   "status": "Published",
+   "updatedAt": null
+  },
+  {
+   "id": "why-amc-matters",
+   "title": "The value of an annual maintenance agreement",
+   "category": "Maintenance",
+   "desc": "Regular inspection finds many mechanical and electrical problems before they interrupt your operation.",
+   "image": 3,
+   "minutes": 4,
+   "date": "2026-07-28",
+   "sections": [
+    [
+     "Faults build gradually",
+     "Dirty coils, deteriorating seals, refrigerant leakage and pressure changes can reduce reliability over time. Many of these can be found during a scheduled inspection."
+    ],
+    [
+     "What a comprehensive agreement covers",
+     "It combines periodic cleaning and testing, records of operating parameters and replacement of appropriate parts."
+    ],
+    [
+     "Count the full cost",
+     "When you judge the cost of maintenance, weigh product spoilage and interrupted operations as well as the direct repair bill."
+    ]
+   ],
+   "status": "Published",
+   "updatedAt": null
+  },
+  {
+   "id": "energy-saving-refrigeration",
+   "title": "Reducing refrigeration running costs",
+   "category": "Efficiency",
+   "desc": "Five working habits that limit unnecessary energy use in commercial refrigeration.",
+   "image": 2,
+   "minutes": 6,
+   "date": "2026-06-09",
+   "sections": [
+    [
+     "Keep the condenser clean",
+     "Clean heat-transfer surfaces so the system can reject heat properly."
+    ],
+    [
+     "Check the seals",
+     "Inspect door and lid seals so warm air does not keep entering the cabinet."
+    ],
+    [
+     "Shorten door-open time",
+     "Organise loading so doors stay open for less time, and use strip curtains where appropriate."
+    ],
+    [
+     "Set the right temperature",
+     "Choose a set point that suits the safe storage requirements of the product."
+    ],
+    [
+     "Record and review temperatures",
+     "Log storage temperatures and review them, so declining performance is noticed early."
+    ]
+   ],
+   "status": "Published",
+   "updatedAt": null
+  }
+ ],
+ "categories": [
+  "Education & workplaces",
+  "Food & cold chain",
+  "Healthcare",
+  "Retail & hospitality"
+ ],
+ "media": [],
+ "seo": {},
+ "settings": {
+  "workspaceName": "Climatrol Studio",
+  "siteContact": "info@climatrolcorp.com",
+  "timezone": "Asia/Kolkata"
+ }
+}

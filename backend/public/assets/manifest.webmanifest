@@ -1,0 +1,18 @@
+{
+  "name": "Climatrol Corporation",
+  "short_name": "Climatrol",
+  "description": "Commercial refrigeration equipment: cold rooms, water coolers, deep freezers and more.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#04192b",
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Get a quote", "url": "/#/contact" },
+    { "name": "Products", "url": "/#/products" }
+  ]
+}

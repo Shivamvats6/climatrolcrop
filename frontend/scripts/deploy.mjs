@@ -1,0 +1,11 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const dest=path.resolve(root,'../backend/public');
+await fs.access(path.join(dest,'index.php'));
+await fs.access(path.join(root,'dist','index.html'));
+await fs.rm(path.join(dest,'assets'),{recursive:true,force:true});
+await fs.cp(path.join(root,'dist','assets'),path.join(dest,'assets'),{recursive:true});
+await fs.copyFile(path.join(root,'dist','index.html'),path.join(dest,'index.html'));
+console.log('React build copied to Laravel public/.');

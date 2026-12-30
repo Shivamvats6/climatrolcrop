@@ -1,0 +1,6 @@
+.cl-auth-form{display:grid;gap:11px;margin:24px 0}
+.cl-auth-form label{font-size:13px;font-weight:600;color:#34465a}
+.cl-auth-form input{font:inherit;padding:13px 14px;border:1px solid #dbe3ed;background:#f8fbfd;border-radius:8px;color:#0b2238;outline:none;width:100%;box-sizing:border-box}
+.cl-auth-form input:focus{border-color:#159fcc;box-shadow:0 0 0 3px #159fcc20}
+.cl-auth-form button{width:100%;margin-top:10px}
+.cl-auth-error{color:#b91c1c;font-size:13px;background:#fef2f2;border-radius:6px;padding:10px}
