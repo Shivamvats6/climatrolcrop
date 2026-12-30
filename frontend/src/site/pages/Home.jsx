@@ -9,6 +9,9 @@ import { Parallax, Reveal, ScrollText, SplitTitle, prefersCalm, useTween } from 
 import { amcPlans, company, principles, zones } from '../data/site';
 import { catalog, emptyDetail } from '../data/catalog';
 
+// Background-free product cut-outs, used only in the hero.
+const heroCutouts = ['water-coolers', 'ro-uv-water-coolers', 'cold-rooms', 'deep-freezers', 'mortuary-systems', 'visi-coolers', 'water-dispensers'];
+
 const degrees = (v) => `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v)}`;
 const railPosition = (temp) => ((20 - temp) / 55) * 100;
 
@@ -44,12 +47,19 @@ function Hero() {
           </div>
         </div>
 
-        <div className="stage" data-tilt="" data-spot="">
+        <div className="stage" data-tilt="">
           <div className="stage-read" aria-live="off">
             <b>{degrees(temperature)}<sup>°C</sup></b>
             <span>{active.name}</span>
           </div>
-          {product ? <ProductArt key={`${active.id}-${product.id}`} product={product} className="stage-art" /> : null}
+          {product ? (
+            <div className="hero3d" key={`${active.id}-${product.id}`}>
+              <span className="hero3d-floor" aria-hidden="true" />
+              {heroCutouts.includes(product.id)
+                ? <img className="hero3d-item" src={asset(`hero-${product.id}.webp`)} alt={product.name} />
+                : <ProductArt product={product} className="stage-art" />}
+            </div>
+          ) : null}
           <div className="stage-foot">
             <div className="stage-chips">
               {shown.map((p, i) => <button type="button" key={p.id} className={p.id === product?.id ? 'on' : ''} aria-pressed={p.id === product?.id} onClick={() => { setAuto(false); setPick(i); }}>{p.name}</button>)}

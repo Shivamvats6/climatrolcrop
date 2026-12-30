@@ -71,6 +71,9 @@
   .cx .stage-read { padding-bottom: 12px; align-items: center; }
   .cx .stage-read b { font-size: 50px; }
   .cx .stage-art { height: min(300px, 62vw); }
+  .cx .hero .stage { padding: 0; }
+  .cx .hero .stage-read { position: static; align-items: center; padding-bottom: 8px; }
+  .cx .hero3d { height: min(420px, 96vw); }
   .cx .rail { height: auto; }
   .cx .rail-track, .cx .rail-scale, .cx .rail-note { display: none; }
   .cx .rail-stops { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; padding: 5px; border-radius: 20px; background: rgba(255, 255, 255, .09); }
