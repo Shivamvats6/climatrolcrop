@@ -22,7 +22,7 @@ body.cx-locked { overflow: hidden; }
   --ease: cubic-bezier(.2, .8, .2, 1);
   --gutter: clamp(20px, 4vw, 40px);
   --lift: 0 34px 60px -36px rgba(4, 25, 43, .42);
-  font-family: 'Archivo Variable', 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-family: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
   font-size: 16.5px;
   line-height: 1.6;
   color: var(--ink);
@@ -33,7 +33,7 @@ body.cx-locked { overflow: hidden; }
 
 /* Element defaults stay at the lowest specificity so component classes always win. */
 :where(.cx) *, :where(.cx) *::before, :where(.cx) *::after { box-sizing: border-box; }
-:where(.cx) :is(h1, h2, h3) { margin: 0; line-height: 1.08; font-stretch: 118%; font-weight: 650; letter-spacing: -.012em; text-wrap: balance; }
+:where(.cx) :is(h1, h2, h3) { margin: 0; line-height: 1.08; font-weight: 650; letter-spacing: -.012em; text-wrap: balance; }
 :where(.cx) h1 { font-size: clamp(36px, 4.7vw, 66px); }
 :where(.cx) h2 { font-size: clamp(30px, 3.5vw, 48px); }
 :where(.cx) h3 { font-size: 20px; line-height: 1.25; }
@@ -216,10 +216,10 @@ body.cx-locked { overflow: hidden; }
 .cx .ft-badges { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding-block: 30px; border-block: 1px solid rgba(255, 255, 255, .11); }
 .cx .ft-badges span { display: grid; grid-template-columns: auto 1fr; column-gap: 16px; align-items: center; font-size: 14px; }
 .cx .ft-badges svg { grid-row: span 2; color: var(--ice); }
-.cx .ft-badges b { color: #fff; font-size: 17px; font-stretch: 115%; }
+.cx .ft-badges b { color: #fff; font-size: 17px; }
 .cx .ft-word { display: flex; justify-content: center; align-items: center; gap: 2vw; padding-block: 36px 8px; user-select: none; pointer-events: none; }
 .cx .ft-word img { width: min(9vw, 130px); opacity: .55; animation: cx-spin 40s linear infinite; }
-.cx .ft-word span { font-size: min(13.5vw, 204px); line-height: .95; font-weight: 800; font-stretch: 122%; letter-spacing: -.02em; background: linear-gradient(180deg, rgba(143, 214, 255, .34), rgba(143, 214, 255, .02)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.cx .ft-word span { font-size: min(13.5vw, 204px); line-height: .95; font-weight: 800; letter-spacing: -.02em; background: linear-gradient(180deg, rgba(143, 214, 255, .34), rgba(143, 214, 255, .02)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .cx .ft-bottom { display: flex; flex-wrap: wrap; gap: 14px 26px; align-items: center; padding-block: 24px 32px; border-top: 1px solid rgba(255, 255, 255, .11); font-size: 13.5px; }
 .cx .ft-bottom > span:first-child { margin-right: auto; }
 .cx .ft-preview { color: #ffd2bd; }
@@ -361,3 +361,6 @@ body.cx-locked { overflow: hidden; }
 .cx .wizard-foot { position: sticky; bottom: -24px; display: flex; align-items: center; justify-content: space-between; gap: 14px; margin: auto -24px -24px; padding: 14px 24px calc(14px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: #fff; }
 .cx .wizard-foot > span { font-size: 13.5px; color: var(--soft); }
 .cx .wizard .form-error { margin-top: 14px; }
+
+/* Headings and large figures */
+.cx :is(h1, h2, h3, h4, .statement-text, .plan-visits b, .stage-read b, .finder-answer b) { font-family: 'Manrope Variable', 'Inter Variable', system-ui, sans-serif; }

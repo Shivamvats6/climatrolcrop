@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from 'react';
-import '@fontsource-variable/archivo/wdth.css';
+import '@fontsource-variable/inter';
+import '@fontsource-variable/manrope';
 import './styles/site.css';
 import './styles/pages.css';
 import './styles/mobile.css';
