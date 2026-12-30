@@ -30,6 +30,22 @@ At launch:
 - Clear `previewNotice` in `frontend/src/site/data/site.js`.
 - Remove `noindex` from `frontend/index.html`, the `X-Robots-Tag` header in `backend/routes/web.php`, and check `backend/public/robots.txt`.
 
+## Quick commands
+Windows local setup (needs PHP 8.4.1+, Composer, Node.js and a running MySQL):
+```powershell
+git clone https://github.com/Shivamvats6/climatrolcrop.git
+cd climatrolcrop
+powershell -ExecutionPolicy Bypass -File .\setup-local.ps1
+```
+Server update (Ubuntu + Nginx, as root), after pushing to `main`:
+```bash
+bash /var/www/climatrolcrop/deploy/deploy.sh
+```
+The server script does not replace content already in the database. To load new content from `catalog.json` (a backup is saved first; admin edits to products, articles, gallery and careers are replaced):
+```bash
+cd /var/www/climatrolcrop/backend && php8.4 artisan cms:sync-content
+```
+
 ## 1. Requirements
 PHP 8.4.1 or newer (the locked packages need it), Composer 2, Node.js 22.12+ or 24 LTS, npm and MySQL 8+ (or compatible MariaDB). Enable PHP PDO MySQL, mbstring, OpenSSL, fileinfo, DOM/XML, ctype, curl, tokenizer and ZIP. For tests enable PDO SQLite.
 
