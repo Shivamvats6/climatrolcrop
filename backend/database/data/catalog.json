@@ -1,72 +1,342 @@
 {
  "gallery": [
   {
-   "id": "commercial-equipment",
-   "title": "Commercial refrigeration equipment",
+   "id": "range-banner",
+   "title": "Commercial refrigeration range",
    "category": "Products",
-   "caption": "Display chiller, water cooler, chest freezer and modular cold room.",
-   "image": "asset:catalog-campaign.webp",
-   "alt": "Illustrative line-up of commercial refrigeration equipment",
+   "caption": "Commercial refrigeration range",
+   "image": "asset:photo-range-banner.webp",
+   "alt": "Commercial refrigeration range",
    "status": "Published",
    "featured": true
   },
   {
-   "id": "puf-panel-room",
-   "title": "PUF-panel room and evaporator",
+   "id": "water-cooler-angle",
+   "title": "Stainless steel water cooler",
+   "category": "Products",
+   "caption": "Stainless steel water cooler",
+   "image": "asset:photo-water-cooler-angle.webp",
+   "alt": "Stainless steel water cooler",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "card-deep-freezers",
+   "title": "Deep freezer on wheels",
+   "category": "Products",
+   "caption": "Deep freezer on wheels",
+   "image": "asset:photo-card-deep-freezers.webp",
+   "alt": "Deep freezer on wheels",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "cold-room-system",
+   "title": "Cold room system",
    "category": "Projects",
-   "caption": "A modular insulated room with its refrigeration unit mounted above the door.",
-   "image": "asset:hero-studio.webp",
-   "alt": "Illustrative modular PUF-panel cold room",
+   "caption": "Cold room system",
+   "image": "asset:photo-cold-room-system.webp",
+   "alt": "Cold room system",
    "status": "Published",
    "featured": false
   },
   {
-   "id": "cooling-equipment",
-   "title": "Commercial cooling equipment",
+   "id": "exhibition-visitors",
+   "title": "Climatrol at an industry exhibition",
    "category": "Facility",
-   "caption": "Refrigeration units serving a temperature-controlled warehouse.",
-   "image": "asset:hero.webp",
-   "alt": "Illustrative industrial refrigeration units in a warehouse",
+   "caption": "Climatrol at an industry exhibition",
+   "image": "asset:photo-exhibition-visitors.webp",
+   "alt": "Climatrol at an industry exhibition",
    "status": "Published",
    "featured": false
   },
   {
-   "id": "maintenance-activity",
-   "title": "Maintenance activity",
+   "id": "cold-room-creative",
+   "title": "Modular PUF panel cold room",
+   "category": "Products",
+   "caption": "Modular PUF panel cold room",
+   "image": "asset:photo-cold-room-creative.webp",
+   "alt": "Modular PUF panel cold room",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "mortuary-poster",
+   "title": "Mortuary chamber system",
+   "category": "Products",
+   "caption": "Mortuary chamber system",
+   "image": "asset:photo-mortuary-poster.webp",
+   "alt": "Mortuary chamber system",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "water-cooler-front",
+   "title": "Water cooler, front view",
+   "category": "Products",
+   "caption": "Water cooler, front view",
+   "image": "asset:photo-water-cooler-front.webp",
+   "alt": "Water cooler, front view",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "fountain-wall",
+   "title": "Wall-mounted drinking fountain",
+   "category": "Products",
+   "caption": "Wall-mounted drinking fountain",
+   "image": "asset:photo-fountain-wall.webp",
+   "alt": "Wall-mounted drinking fountain",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "range-collage",
+   "title": "Cooling equipment range",
+   "category": "Products",
+   "caption": "Cooling equipment range",
+   "image": "asset:photo-range-collage.webp",
+   "alt": "Cooling equipment range",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "visi-retail",
+   "title": "Glass door visi cooler",
+   "category": "Products",
+   "caption": "Glass door visi cooler",
+   "image": "asset:photo-visi-retail.webp",
+   "alt": "Glass door visi cooler",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "fountain-cropped",
+   "title": "Bottle filling station",
+   "category": "Products",
+   "caption": "Bottle filling station",
+   "image": "asset:photo-fountain-cropped.webp",
+   "alt": "Bottle filling station",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "engineering",
+   "title": "Engineered in-house",
    "category": "Service",
-   "caption": "Checking pressures and components during a service visit.",
-   "image": "asset:service-motion.webp",
-   "alt": "Illustrative technician inspecting refrigeration equipment",
+   "caption": "Engineered in-house",
+   "image": "asset:photo-engineering.webp",
+   "alt": "Engineered in-house",
    "status": "Published",
    "featured": false
   },
   {
-   "id": "stainless-finish",
-   "title": "Stainless-steel cabinet detail",
-   "category": "Products",
-   "caption": "Brushed stainless finish and full-length handle.",
-   "image": "asset:quote-detail.webp",
-   "alt": "Illustrative close-up of a stainless-steel refrigerator handle",
-   "status": "Published",
-   "featured": false
-  },
-  {
-   "id": "equipment-range",
-   "title": "Equipment range",
-   "category": "Products",
-   "caption": "Coolers, cold room, freezer, mortuary chamber, display, dispenser and condensing unit.",
-   "image": "asset:products.webp",
-   "alt": "Illustrative grid of refrigeration and water-cooling equipment",
-   "status": "Published",
-   "featured": false
-  },
-  {
-   "id": "engineering-team",
-   "title": "Engineering at work",
+   "id": "exhibition-booth",
+   "title": "Exhibition booth",
    "category": "Facility",
-   "caption": "Engineers reviewing a refrigeration assembly.",
-   "image": "asset:career-team.webp",
-   "alt": "Illustrative engineers inspecting refrigeration components",
+   "caption": "Exhibition booth",
+   "image": "asset:photo-exhibition-booth.webp",
+   "alt": "Exhibition booth",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "cold-room-modular",
+   "title": "Modular cold room",
+   "category": "Projects",
+   "caption": "Modular cold room",
+   "image": "asset:photo-cold-room-modular.webp",
+   "alt": "Modular cold room",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "ro-uv-150",
+   "title": "150/150 RO+UV water cooler",
+   "category": "Products",
+   "caption": "150/150 RO+UV water cooler",
+   "image": "asset:photo-ro-uv-150.webp",
+   "alt": "150/150 RO+UV water cooler",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "ro-uv-40-80",
+   "title": "40/80 RO+UV water cooler",
+   "category": "Products",
+   "caption": "40/80 RO+UV water cooler",
+   "image": "asset:photo-ro-uv-40-80.webp",
+   "alt": "40/80 RO+UV water cooler",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "ro-uv-60-80",
+   "title": "60/80 RO+UV water cooler",
+   "category": "Products",
+   "caption": "60/80 RO+UV water cooler",
+   "image": "asset:photo-ro-uv-60-80.webp",
+   "alt": "60/80 RO+UV water cooler",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "ro-uv-80-120",
+   "title": "80/120 RO+UV water cooler",
+   "category": "Products",
+   "caption": "80/120 RO+UV water cooler",
+   "image": "asset:photo-ro-uv-80-120.webp",
+   "alt": "80/120 RO+UV water cooler",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "ro-uv-internal",
+   "title": "RO+UV purification assembly",
+   "category": "Products",
+   "caption": "RO+UV purification assembly",
+   "image": "asset:photo-ro-uv-internal.webp",
+   "alt": "RO+UV purification assembly",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "water-cooler-ss150",
+   "title": "SS-150/150 drinking water cooler",
+   "category": "Products",
+   "caption": "SS-150/150 drinking water cooler",
+   "image": "asset:photo-water-cooler-ss150.webp",
+   "alt": "SS-150/150 drinking water cooler",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "water-cooler-range",
+   "title": "Hot, cold and normal water range",
+   "category": "Products",
+   "caption": "Hot, cold and normal water range",
+   "image": "asset:photo-water-cooler-range.webp",
+   "alt": "Hot, cold and normal water range",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "bubbler-chiller",
+   "title": "Bubbler with chiller",
+   "category": "Products",
+   "caption": "Bubbler with chiller",
+   "image": "asset:photo-bubbler-chiller.webp",
+   "alt": "Bubbler with chiller",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "bottle-filler-three",
+   "title": "Three-station bottle filler",
+   "category": "Products",
+   "caption": "Three-station bottle filler",
+   "image": "asset:photo-bottle-filler-three.webp",
+   "alt": "Three-station bottle filler",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "bottle-filler-floor",
+   "title": "Floor-standing bottle filler and bubbler",
+   "category": "Products",
+   "caption": "Floor-standing bottle filler and bubbler",
+   "image": "asset:photo-bottle-filler-floor.webp",
+   "alt": "Floor-standing bottle filler and bubbler",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "bottle-filler-wall",
+   "title": "Wall-mounted bottle filler",
+   "category": "Products",
+   "caption": "Wall-mounted bottle filler",
+   "image": "asset:photo-bottle-filler-wall.webp",
+   "alt": "Wall-mounted bottle filler",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "visi-single",
+   "title": "Single-door visi cooler",
+   "category": "Products",
+   "caption": "Single-door visi cooler",
+   "image": "asset:photo-visi-single.webp",
+   "alt": "Single-door visi cooler",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "visi-multi",
+   "title": "Multi-door visi cooler",
+   "category": "Products",
+   "caption": "Multi-door visi cooler",
+   "image": "asset:photo-visi-multi.webp",
+   "alt": "Multi-door visi cooler",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "condensing-unit",
+   "title": "Condensing unit",
+   "category": "Products",
+   "caption": "Condensing unit",
+   "image": "asset:photo-condensing-unit.webp",
+   "alt": "Condensing unit",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "evaporator",
+   "title": "Dual fan evaporator",
+   "category": "Products",
+   "caption": "Dual fan evaporator",
+   "image": "asset:photo-evaporator.webp",
+   "alt": "Dual fan evaporator",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "freezer-single",
+   "title": "Single-door chest freezer",
+   "category": "Products",
+   "caption": "Single-door chest freezer",
+   "image": "asset:photo-freezer-single.webp",
+   "alt": "Single-door chest freezer",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "freezer-three",
+   "title": "Three-door chest freezer",
+   "category": "Products",
+   "caption": "Three-door chest freezer",
+   "image": "asset:photo-freezer-three.webp",
+   "alt": "Three-door chest freezer",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "water-dispenser-cabinet",
+   "title": "Water dispenser with cabinet",
+   "category": "Products",
+   "caption": "Water dispenser with cabinet",
+   "image": "asset:photo-water-dispenser-cabinet.webp",
+   "alt": "Water dispenser with cabinet",
+   "status": "Published",
+   "featured": false
+  },
+  {
+   "id": "range-promo",
+   "title": "Quality refrigeration equipment",
+   "category": "Products",
+   "caption": "Quality refrigeration equipment",
+   "image": "asset:photo-range-promo.webp",
+   "alt": "Quality refrigeration equipment",
    "status": "Published",
    "featured": false
   }
@@ -175,7 +445,8 @@
    ],
    "idx": 0,
    "status": "Published",
-   "updatedAt": null
+   "updatedAt": null,
+   "mediaId": "asset:photo-card-water-coolers.webp"
   },
   {
    "id": "ro-uv-water-coolers",
@@ -193,7 +464,8 @@
    ],
    "idx": 1,
    "status": "Published",
-   "updatedAt": null
+   "updatedAt": null,
+   "mediaId": "asset:photo-card-ro-uv.webp"
   },
   {
    "id": "cold-rooms",
@@ -211,7 +483,8 @@
    ],
    "idx": 2,
    "status": "Published",
-   "updatedAt": null
+   "updatedAt": null,
+   "mediaId": "asset:photo-card-cold-rooms.webp"
   },
   {
    "id": "deep-freezers",
@@ -229,7 +502,8 @@
    ],
    "idx": 3,
    "status": "Published",
-   "updatedAt": null
+   "updatedAt": null,
+   "mediaId": "asset:photo-card-deep-freezers.webp"
   },
   {
    "id": "mortuary-systems",
@@ -246,7 +520,8 @@
    ],
    "idx": 4,
    "status": "Published",
-   "updatedAt": null
+   "updatedAt": null,
+   "mediaId": "asset:photo-card-mortuary.webp"
   },
   {
    "id": "visi-coolers",
@@ -263,7 +538,8 @@
    ],
    "idx": 5,
    "status": "Published",
-   "updatedAt": null
+   "updatedAt": null,
+   "mediaId": "asset:photo-card-visi.webp"
   },
   {
    "id": "water-dispensers",
@@ -280,7 +556,8 @@
    ],
    "idx": 6,
    "status": "Published",
-   "updatedAt": null
+   "updatedAt": null,
+   "mediaId": "asset:photo-card-dispensers.webp"
   }
  ],
  "blogs": [
@@ -289,7 +566,7 @@
    "title": "Choosing an appropriate cold-room size",
    "category": "Cold chain",
    "desc": "Floor area alone does not decide refrigeration capacity. These are the load factors to bring to your engineer.",
-   "image": 1,
+   "image": "asset:photo-cold-room-blog.webp",
    "minutes": 5,
    "date": "2026-08-12",
    "sections": [
@@ -318,7 +595,7 @@
    "title": "The value of an annual maintenance agreement",
    "category": "Maintenance",
    "desc": "Regular inspection finds many mechanical and electrical problems before they interrupt your operation.",
-   "image": 3,
+   "image": "asset:photo-exhibition-booth.webp",
    "minutes": 4,
    "date": "2026-07-28",
    "sections": [
@@ -343,7 +620,7 @@
    "title": "Reducing refrigeration running costs",
    "category": "Efficiency",
    "desc": "Five working habits that limit unnecessary energy use in commercial refrigeration.",
-   "image": 2,
+   "image": "asset:photo-range-banner.webp",
    "minutes": 6,
    "date": "2026-06-09",
    "sections": [

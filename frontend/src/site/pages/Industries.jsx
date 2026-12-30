@@ -13,7 +13,7 @@ export function Industries() {
   const { products } = useCatalog();
   return (
     <>
-      <PageHero title="Cooling for every kind of site" text="A school corridor, a factory floor and a mortuary need very different equipment. Start with your sector." image="editorial.webp" crumbs={[['Industries']]} />
+      <PageHero title="Cooling for every kind of site" text="A school corridor, a factory floor and a mortuary need very different equipment. Start with your sector." image="photo-visi-retail.webp" crumbs={[['Industries']]} />
       <section className="sec">
         <div className="wrap sector-rows">
           {sectors.map((s) => (

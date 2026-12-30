@@ -27,7 +27,7 @@ export const catalog = {
     tables: [{ title: 'CS / SS RO+UV series', columns: ['Model', 'Cooling (L/h)', 'Tank (L)', 'Purified (L/h)', 'RO membranes', 'Power (W)'], rows: roModels }],
   },
   'cold-rooms': {
-    temp: '+20 to −35 °C', headline: 'Built to your room size', scene: 'hero-studio.webp', applications: ['Dairy', 'Food processing', 'Pharmaceuticals', 'Hospitality', 'Quick-service restaurants', 'Cold-chain warehousing'],
+    temp: '+20 to −35 °C', headline: 'Built to your room size', scene: 'photo-cold-room-system.webp', applications: ['Dairy', 'Food processing', 'Pharmaceuticals', 'Hospitality', 'Quick-service restaurants', 'Cold-chain warehousing'],
     specs: [['Room temperature', '+20 to −35 °C'], ['Panel thickness', '60, 80, 100, 120, 150 mm'], ['Panel density', '40 ±2 kg/m³'], ['Finish', 'PP or stainless steel'], ['Flush door', '34 × 78 in, cam locking'], ['Refrigerants', 'R404A, R134a, R290']],
     specNote: 'Catalogue figures. The product overview lists +15 to −25 °C and 60, 80 or 100 mm panels. Your quotation confirms both.',
     tables: [

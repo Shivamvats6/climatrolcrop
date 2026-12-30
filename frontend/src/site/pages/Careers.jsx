@@ -60,7 +60,7 @@ export default function Careers() {
 
   return (
     <>
-      <PageHero title="Build refrigeration that has to work" text="We look for engineering, service, sales and production people who are interested in commercial refrigeration." image="career-team.webp" crumbs={[['Careers']]}>
+      <PageHero title="Build refrigeration that has to work" text="We look for engineering, service, sales and production people who are interested in commercial refrigeration." image="photo-exhibition-visitors.webp" crumbs={[['Careers']]}>
         <Button kind="light" onClick={() => setApplying('general')} icon="right">Send your resume</Button>
       </PageHero>
 

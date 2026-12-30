@@ -41,20 +41,20 @@ export const zones = [
 ];
 
 export const processSteps = [
-  { title: 'Site assessment', text: 'We look at the thermal load, product volume, how the equipment will be used and the heat around the site.', image: 'service-motion.webp' },
-  { title: 'Engineering and sizing', text: 'Equipment and layout are chosen for the actual load. Floor area alone does not decide capacity.', image: 'career-team.webp' },
-  { title: 'Fabrication and testing', text: 'Design, fabrication, panel foaming and testing happen in our own production setup, with documented pre-dispatch tests.', image: 'hero.webp' },
-  { title: 'Installation and commissioning', text: 'Insulated panels, refrigeration piping, electricals and controls are assembled on site, then start-up tested.', image: 'hero-studio.webp' },
-  { title: 'Maintenance', text: 'Scheduled servicing, breakdown support and annual maintenance contracts keep the system running.', image: 'quote-detail.webp' },
+  { title: 'Site assessment', text: 'We look at the thermal load, product volume, how the equipment will be used and the heat around the site.', image: 'photo-cold-room-modular-wide.webp' },
+  { title: 'Engineering and sizing', text: 'Equipment and layout are chosen for the actual load. Floor area alone does not decide capacity.', image: 'photo-range-collage.webp' },
+  { title: 'Fabrication and testing', text: 'Design, fabrication, panel foaming and testing happen in our own production setup, with documented pre-dispatch tests.', image: 'photo-engineering.webp' },
+  { title: 'Installation and commissioning', text: 'Insulated panels, refrigeration piping, electricals and controls are assembled on site, then start-up tested.', image: 'photo-cold-room-system.webp' },
+  { title: 'Maintenance', text: 'Scheduled servicing, breakdown support and annual maintenance contracts keep the system running.', image: 'photo-exhibition-booth.webp' },
 ];
 
 export const sectors = [
-  { id: 'government', name: 'Government', icon: 'landmark', image: 'hero.webp', text: 'Drinking water and refrigeration equipment for public offices, stations and civic facilities.', products: ['water-coolers', 'ro-uv-water-coolers', 'mortuary-systems'] },
-  { id: 'manufacturing', name: 'Manufacturing', icon: 'factory', image: 'career-team.webp', text: 'Chilled drinking water for shop floors and canteens, and cold storage that supports production.', products: ['water-coolers', 'ro-uv-water-coolers', 'cold-rooms'] },
-  { id: 'healthcare', name: 'Healthcare', icon: 'health', image: 'hero-studio.webp', text: 'Controlled-temperature storage for hospitals, medical colleges and forensic facilities.', products: ['mortuary-systems', 'cold-rooms', 'water-coolers'] },
-  { id: 'education', name: 'Education', icon: 'cap', image: 'service-motion.webp', text: 'Chilled and purified drinking water for schools, colleges and campuses.', products: ['water-coolers', 'ro-uv-water-coolers', 'water-dispensers'] },
-  { id: 'defence', name: 'Defence', icon: 'shield', image: 'quote-detail.webp', text: 'Refrigeration and drinking-water equipment for demanding defence establishments.', products: ['cold-rooms', 'deep-freezers', 'water-coolers'] },
-  { id: 'hospitality', name: 'Hospitality', icon: 'utensils', image: 'catalog-campaign.webp', text: 'Cold rooms, freezers and display cooling for hotels, restaurants and food retail.', products: ['cold-rooms', 'deep-freezers', 'visi-coolers'] },
+  { id: 'government', name: 'Government', icon: 'landmark', image: 'photo-exhibition-visitors.webp', text: 'Drinking water and refrigeration equipment for public offices, stations and civic facilities.', products: ['water-coolers', 'ro-uv-water-coolers', 'mortuary-systems'] },
+  { id: 'manufacturing', name: 'Manufacturing', icon: 'factory', image: 'photo-range-collage.webp', text: 'Chilled drinking water for shop floors and canteens, and cold storage that supports production.', products: ['water-coolers', 'ro-uv-water-coolers', 'cold-rooms'] },
+  { id: 'healthcare', name: 'Healthcare', icon: 'health', image: 'photo-cold-room-modular-wide.webp', text: 'Controlled-temperature storage for hospitals, medical colleges and forensic facilities.', products: ['mortuary-systems', 'cold-rooms', 'water-coolers'] },
+  { id: 'education', name: 'Education', icon: 'cap', image: 'photo-ro-uv-150-wide.webp', text: 'Chilled and purified drinking water for schools, colleges and campuses.', products: ['water-coolers', 'ro-uv-water-coolers', 'water-dispensers'] },
+  { id: 'defence', name: 'Defence', icon: 'shield', image: 'photo-cold-room-system.webp', text: 'Refrigeration and drinking-water equipment for demanding defence establishments.', products: ['cold-rooms', 'deep-freezers', 'water-coolers'] },
+  { id: 'hospitality', name: 'Hospitality', icon: 'utensils', image: 'photo-visi-retail.webp', text: 'Cold rooms, freezers and display cooling for hotels, restaurants and food retail.', products: ['cold-rooms', 'deep-freezers', 'visi-coolers'] },
 ];
 
 export const principles = [
@@ -89,3 +89,46 @@ export const faqs = [
   ['What affects the price of an AMC?', 'Equipment type, age, number of units and location.'],
   ['Are the listed specifications final?', 'They are catalogue figures. The model and its specification are confirmed in your written quotation.'],
 ];
+
+export const clientLogos = {
+  'Indian Railways': 'client-indian-railways.webp',
+  'Maruti Suzuki': 'client-maruti-suzuki.webp',
+  'Indian Oil': 'client-indian-oil.webp',
+  'ONGC': 'client-ongc.webp',
+  'Airports Authority of India': 'client-airports-authority-of-india.webp',
+  'CPWD': 'client-cpwd.webp',
+  'IIT Delhi': 'client-iit-delhi.webp',
+  'University of Delhi': 'client-university-of-delhi.webp',
+  'Apollo Hospitals': 'client-apollo-hospitals.webp',
+  'Fortis Healthcare': 'client-fortis-healthcare.webp',
+  'Kailash Hospital': 'client-kailash-hospital.webp',
+  'Amul': 'client-amul.webp',
+  'Mother Dairy': 'client-mother-dairy.webp',
+  'Verka': 'client-verka.webp',
+  'Model Dairy': 'client-model-dairy.webp',
+  'Dabur': 'client-dabur.webp',
+  'Haldiram’s': 'client-haldiram-s.webp',
+  'Bikanervala': 'client-bikanervala.webp',
+  'Varun Beverages': 'client-varun-beverages.webp',
+  'RJ Corp': 'client-rj-corp.webp',
+  'Marriott': 'client-marriott.webp',
+  'The LaLiT': 'client-the-lalit.webp',
+  'KFC': 'client-kfc.webp',
+  'Pizza Hut': 'client-pizza-hut.webp',
+  'Rebel Foods': 'client-rebel-foods.webp',
+  'DLF': 'client-dlf.webp',
+  'Vadilal': 'client-vadilal.webp',
+  'Havmor': 'client-havmor.webp',
+  'Cream Bell': 'client-cream-bell.webp',
+  'Prasuma': 'client-prasuma.webp',
+  'Delhi Public School': 'client-delhi-public-school.webp',
+  'Pathways School': 'client-pathways-school.webp',
+  'Embassy of the United States of America': 'client-embassy-of-the-united-states-of-america.webp',
+  'Ministry of Food Processing Industries': 'client-ministry-of-food-processing-industries.webp',
+  'ThreeBond': 'client-threebond.webp',
+  'Umrao Group': 'client-umrao-group.webp',
+  'Vango': 'client-vango.webp',
+  'Raja Biscuits': 'client-raja-biscuits.webp',
+  'Aanchal': 'client-aanchal.webp',
+  'Piccadily New Delhi': 'client-piccadily-new-delhi.webp',
+};

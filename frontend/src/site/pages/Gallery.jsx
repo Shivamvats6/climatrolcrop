@@ -76,7 +76,6 @@ export default function Gallery() {
   const [layout, setLayout] = useState('grid');
   const [at, setAt] = useState(null);
   const items = gallery.filter((g) => mediaUrl(g.image) && (category === 'All' || g.category === category));
-  const illustrative = gallery.length > 0 && gallery.every((g) => String(g.image).startsWith('asset:'));
   const close = useCallback(() => setAt(null), []);
 
   return (
@@ -91,7 +90,6 @@ export default function Gallery() {
               <button type="button" className={layout === 'list' ? 'on' : ''} aria-pressed={layout === 'list'} onClick={() => setLayout('list')} aria-label="List view"><Icon name="menu" size={18} /></button>
             </div>
           </div>
-          {illustrative ? <p className="note">These images are illustrative. Approved photographs of installations will replace them.</p> : null}
           <div className={`gallery gallery-${layout}`}>
             {items.map((g, i) => (
               <Reveal key={`${category}-${g.id}`} variant="zoom" delay={(i % 3) * 80} className={tileClass(i, items.length)}>

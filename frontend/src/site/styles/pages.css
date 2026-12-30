@@ -482,3 +482,14 @@
 .cx .notfound .rays { position: absolute; width: 900px; right: -300px; top: -200px; opacity: .08; }
 .cx .notfound > .wrap { position: relative; }
 .cx .notfound p { margin-top: 16px; max-width: 46ch; color: rgba(255, 255, 255, .74); }
+
+/* Client logos inside the marquee chips */
+.cx .marquee li.has-logo { padding: 8px 18px; border-radius: 18px; }
+.cx .marquee li.has-logo img { display: block; width: 116px; height: 72px; object-fit: contain; }
+/* Product photos and posters are shown whole in the gallery */
+.cx .shot img { object-fit: contain; background: #fff; }
+/* Product images fit inside their frame instead of overflowing it */
+.cx .art-photo { grid-template: minmax(0, 1fr) / minmax(0, 1fr); overflow: hidden; }
+.cx .art > img { min-height: 0; min-width: 0; }
+/* keep the temperature tag off the poster heading */
+.cx .pcard-media .art-photo { padding: 52px 10px 8px; }

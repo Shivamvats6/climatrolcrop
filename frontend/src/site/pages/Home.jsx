@@ -140,7 +140,7 @@ function Statement() {
         <ScrollText className="statement-text" text="We build custom refrigeration projects with insulated PUF panels, condensing units and rack systems for the food, pharmaceutical, chemical and cold-chain sectors, with particular attention to hot operating environments." />
         <div className="statement-grid">
           <Reveal variant="wipe" className="statement-media">
-            <Parallax amount={36}><img src={asset('hero.webp')} alt="Illustrative refrigeration units in a temperature-controlled warehouse" loading="lazy" /></Parallax>
+            <Parallax amount={36}><img src={asset('photo-exhibition-booth.webp')} alt="Climatrol exhibition booth" loading="lazy" /></Parallax>
           </Reveal>
           <ul className="principles">
             {principles.map((p, i) => (

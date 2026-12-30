@@ -9,7 +9,7 @@ import { company, principles } from '../data/site';
 export default function About() {
   return (
     <>
-      <PageHero title="Refrigeration engineered and built in India" text="Climatrol Corporation develops commercial refrigeration equipment for a range of Indian businesses, from custom cold storage to water cooling, preservation and retail display." image="career-team.webp" crumbs={[['About']]}>
+      <PageHero title="Refrigeration engineered and built in India" text="Climatrol Corporation develops commercial refrigeration equipment for a range of Indian businesses, from custom cold storage to water cooling, preservation and retail display." image="photo-range-collage.webp" crumbs={[['About']]}>
         <Button kind="light" href="#/products" icon="right">See what we make</Button>
         <Button kind="ghost" href="#/contact">Talk to us</Button>
       </PageHero>
@@ -32,7 +32,7 @@ export default function About() {
         </div>
       </section>
       <div className="scene">
-        <Parallax amount={60}><img src={asset('hero-studio.webp')} alt="Illustrative modular cold room" loading="lazy" /></Parallax>
+        <Parallax amount={60}><img src={asset('photo-range-banner.webp')} alt="Climatrol commercial refrigeration range" loading="lazy" /></Parallax>
       </div>
       <section className="sec">
         <div className="wrap">

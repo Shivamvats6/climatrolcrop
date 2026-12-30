@@ -128,7 +128,7 @@ export default function ProductDetail({ id }) {
 
       {detail.scene ? (
         <div className="scene">
-          <Parallax amount={50}><img src={asset(detail.scene)} alt={`Illustrative ${product.name} installation`} loading="lazy" /></Parallax>
+          <Parallax amount={50}><img src={asset(detail.scene)} alt={product.name} loading="lazy" /></Parallax>
         </div>
       ) : null}
 

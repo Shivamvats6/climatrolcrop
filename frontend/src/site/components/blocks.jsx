@@ -3,7 +3,7 @@ import Icon from './Icon';
 import { Cover, Head } from './common';
 import { asset } from '../lib/data';
 import { Reveal } from '../lib/motion';
-import { clientNames, nameplate, processSteps, sectors, showClientNames } from '../data/site';
+import { clientLogos, clientNames, nameplate, processSteps, sectors, showClientNames } from '../data/site';
 
 // Styled after the data plate riveted to a refrigeration unit.
 export function Nameplate() {
@@ -24,8 +24,8 @@ export function ClientMarquee() {
       <div className="wrap"><h2>Organisations listed on climatrolcorp.com</h2></div>
       {[clientNames.slice(0, half), clientNames.slice(half)].map((row, i) => (
         <div className={`marquee ${i ? 'reverse' : ''}`} key={i}>
-          <ul>{row.map((n) => <li key={n}>{n}</li>)}</ul>
-          <ul aria-hidden="true">{row.map((n) => <li key={n}>{n}</li>)}</ul>
+          <ul>{row.map((n) => <li key={n} className="has-logo"><img src={asset(clientLogos[n])} alt={n} /></li>)}</ul>
+          <ul aria-hidden="true">{row.map((n) => <li key={n} className="has-logo"><img src={asset(clientLogos[n])} alt="" /></li>)}</ul>
         </div>
       ))}
     </section>

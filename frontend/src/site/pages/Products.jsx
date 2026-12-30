@@ -45,7 +45,7 @@ export default function Products() {
 
   return (
     <>
-      <PageHero title="Refrigeration and drinking-water equipment" text="Cold storage, water cooling and purification, display and frozen storage. Choose a product to see capacities, temperature ranges and model tables." image="catalog-campaign.webp" crumbs={[['Products']]}>
+      <PageHero title="Refrigeration and drinking-water equipment" text="Cold storage, water cooling and purification, display and frozen storage. Choose a product to see capacities, temperature ranges and model tables." image="photo-range-banner.webp" crumbs={[['Products']]}>
         <Button kind="light" onClick={() => open('finder')} icon="sliders">Find equipment</Button>
       </PageHero>
       <section className="sec">
