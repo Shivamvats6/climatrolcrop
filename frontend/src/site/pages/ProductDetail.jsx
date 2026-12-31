@@ -1,11 +1,11 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Icon from '../components/Icon';
-import { Accordion, Button, Head, PageHero, ProductArt } from '../components/common';
-import { ProductCard } from './Products';
+import { Accordion, Button, Head, PageHero, ProductArt, Fit } from '../components/common';
+import { ProductCard, featureClass } from './Products';
 import NotFound from './NotFound';
 import { useCatalog, asset } from '../lib/data';
 import { useUi } from '../lib/ui';
-import { Parallax, Reveal, prefersCalm, useScrollFrame } from '../lib/motion';
+import { Reveal, prefersCalm, useScrollFrame } from '../lib/motion';
 import { catalog, emptyDetail, pickModel } from '../data/catalog';
 import { company, faqs } from '../data/site';
 
@@ -128,7 +128,7 @@ export default function ProductDetail({ id }) {
 
       {detail.scene ? (
         <div className="scene">
-          <Parallax amount={50}><img src={asset(detail.scene)} alt={product.name} loading="lazy" /></Parallax>
+          <Fit src={asset(detail.scene)} alt={product.name} min={1.2} max={2.4} />
         </div>
       ) : null}
 
@@ -171,7 +171,7 @@ export default function ProductDetail({ id }) {
       <section className="sec no-print">
         <div className="wrap">
           <Head title="Related equipment"><Button kind="outline" href="#/products" icon="right">All products</Button></Head>
-          <div className="pgrid">{related.map((p) => <ProductCard key={p.id} product={p} />)}</div>
+          <div className="pgrid">{related.map((p, i) => <div key={p.id} className={`rv-plain ${featureClass(i, related.length)}`}><ProductCard product={p} /></div>)}</div>
         </div>
       </section>
     </div>

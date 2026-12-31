@@ -1,10 +1,10 @@
 import React from 'react';
 import Icon from '../components/Icon';
-import { Button, Head, PageHero } from '../components/common';
+import { Button, Head, PageHero, Fit } from '../components/common';
 import { ProcessStory } from '../components/blocks';
 import { asset } from '../lib/data';
 import { useUi } from '../lib/ui';
-import { Parallax, Reveal } from '../lib/motion';
+import { Reveal } from '../lib/motion';
 
 // Capabilities only. Named case studies are added once the client approves them.
 const capabilities = [
@@ -25,7 +25,7 @@ export default function Projects() {
         <div className="wrap stack">
           {capabilities.map((c, i) => (
             <article className="stack-card" key={c.title} style={{ '--i': i }}>
-              <div className="stack-media"><Parallax amount={24}><img src={asset(c.image)} alt="" loading="lazy" /></Parallax></div>
+              <div className="stack-media"><Fit src={asset(c.image)} /></div>
               <div className="stack-copy">
                 <i><Icon name={c.icon} size={30} /></i>
                 <h2>{c.title}</h2>

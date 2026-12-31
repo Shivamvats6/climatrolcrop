@@ -83,11 +83,6 @@
 .cx .statement { padding-bottom: clamp(72px, 8vw, 120px); }
 .cx .statement-text { max-width: 27ch; font-size: clamp(27px, 3.9vw, 54px); font-weight: 620; line-height: 1.2; letter-spacing: -.015em; }
 .cx .statement-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(32px, 5vw, 72px); margin-top: clamp(48px, 6vw, 80px); align-items: stretch; }
-.cx .statement-media { min-height: 460px; }
-.cx .statement-media > .parallax { border-radius: var(--r-xl); overflow: hidden; transform: none; }
-.cx .statement-media > .parallax > img { transform: translate3d(0, var(--py, 0), 0) scale(1.18); position: absolute; inset: 0; }
-.cx .statement-media { position: relative; }
-.cx .statement-media > .parallax { position: absolute; inset: 0; }
 .cx .principles li { display: flex; gap: 20px; padding: 24px 0; border-top: 1px solid var(--line); }
 .cx .principles li:last-child { border-bottom: 1px solid var(--line); }
 .cx .principles i { display: grid; place-items: center; width: 56px; height: 56px; flex: none; border-radius: 18px; background: var(--frost); color: var(--deep); transition: background-color .3s, color .3s, rotate .4s var(--ease); }
@@ -110,8 +105,6 @@
 .cx .process-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(32px, 5vw, 80px); align-items: start; }
 .cx .process-media { position: sticky; top: 100px; height: min(600px, calc(100vh - 140px)); }
 .cx .process-frame { position: relative; height: 100%; border-radius: var(--r-xl); overflow: hidden; background: var(--ink-2); }
-.cx .process-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; scale: 1.12; transition: opacity .8s ease, scale 1.6s var(--ease); }
-.cx .process-frame img.on { opacity: 1; scale: 1; }
 .cx .process-count { position: absolute; left: 20px; bottom: 20px; padding: 8px 16px; border-radius: 999px; background: rgba(4, 25, 43, .75); backdrop-filter: blur(8px); font-size: 14px; font-weight: 650; font-variant-numeric: tabular-nums; }
 .cx .process-list li { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; min-height: 44vh; opacity: .42; transition: opacity .4s; }
 .cx .process-list li.on { opacity: 1; }
@@ -119,21 +112,7 @@
 .cx .process-list li.on .process-num { background: var(--ice); border-color: var(--ice); color: var(--ink); }
 .cx .process-list h3 { font-size: clamp(24px, 2.4vw, 34px); }
 .cx .process-list p { margin-top: 12px; max-width: 44ch; font-size: 17px; color: rgba(255, 255, 255, .78); }
-.cx .process-list img { display: none; }
 
-/* ---------- Sector panels ---------- */
-.cx .panels { display: flex; gap: 12px; height: 520px; }
-.cx .panel { position: relative; flex: 1; min-width: 0; border-radius: var(--r-l); overflow: hidden; color: #fff; background: var(--ink-2); transition: flex-grow .7s var(--ease); }
-.cx .panel.on { flex-grow: 3.6; }
-.cx .panel > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: scale 1.2s var(--ease); }
-.cx .panel.on > img { scale: 1.06; }
-.cx .panel::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(4, 25, 43, .12) 20%, rgba(4, 25, 43, .94)); }
-.cx .panel-body { position: absolute; z-index: 1; inset: auto 0 0; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 22px; }
-.cx .panel-body i { display: grid; place-items: center; width: 50px; height: 50px; border-radius: 16px; background: rgba(255, 255, 255, .14); backdrop-filter: blur(8px); }
-.cx .panel-body strong { font-size: 22px; font-weight: 660; line-height: 1.2; }
-.cx .panel-body > span { max-width: 34ch; width: max-content; min-width: 260px; font-size: 14.5px; color: rgba(255, 255, 255, .82); max-height: 0; opacity: 0; overflow: hidden; white-space: normal; transition: opacity .4s, max-height .5s var(--ease); }
-.cx .panel.on .panel-body > span { opacity: 1; max-height: 120px; transition-delay: .2s; }
-.cx .panel:not(.on) strong { writing-mode: vertical-rl; rotate: 180deg; }
 
 /* ---------- AMC teaser ---------- */
 .cx .amc-teaser { background: linear-gradient(180deg, #fff, var(--frost)); }

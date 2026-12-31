@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Icon from './Icon';
-import { Cover, Head } from './common';
+import { Cover, Fit, Head } from './common';
 import { asset } from '../lib/data';
 import { Reveal } from '../lib/motion';
 import { clientLogos, clientNames, nameplate, processSteps, sectors, showClientNames } from '../data/site';
@@ -51,7 +51,7 @@ export function ProcessStory({ title = 'How a project runs' }) {
         <div className="process-grid">
           <div className="process-media">
             <div className="process-frame">
-              {processSteps.map((s, i) => <img key={s.title} src={asset(s.image)} alt="" loading="lazy" className={i === active ? 'on' : ''} />)}
+              {processSteps.map((s, i) => <Fit key={s.title} src={asset(s.image)} className={i === active ? 'on' : ''} />)}
               <span className="process-count">{active + 1} / {processSteps.length}</span>
             </div>
           </div>
@@ -61,7 +61,7 @@ export function ProcessStory({ title = 'How a project runs' }) {
                 <span className="process-num">{i + 1}</span>
                 <h3>{s.title}</h3>
                 <p>{s.text}</p>
-                <img src={asset(s.image)} alt="" loading="lazy" />
+                <Fit className="process-shot" src={asset(s.image)} min={1.2} max={1.9} />
               </li>
             ))}
           </ol>
@@ -72,21 +72,23 @@ export function ProcessStory({ title = 'How a project runs' }) {
 }
 
 export function SectorPanels() {
-  const [open, setOpen] = useState(0);
   return (
     <section className="sec sectors">
       <div className="wrap">
         <Head title="Sectors we build for" text="Each site has its own load, temperature and usage pattern." />
-        <div className="panels">
+        <div className="sector-cards">
           {sectors.map((s, i) => (
-            <a key={s.id} href={`#/industry/${s.id}`} className={`panel ${open === i ? 'on' : ''}`} onMouseEnter={() => setOpen(i)} onFocus={() => setOpen(i)}>
-              <img src={asset(s.image)} alt="" loading="lazy" />
-              <span className="panel-body">
-                <i><Icon name={s.icon} size={24} /></i>
-                <strong>{s.name}</strong>
-                <span>{s.text}</span>
-              </span>
-            </a>
+            <Reveal key={s.id} delay={(i % 2) * 90}>
+              <a href={`#/industry/${s.id}`} className="sector-card">
+                <Fit src={asset(s.image)} min={1.4} max={2} />
+                <span className="sector-card-body">
+                  <i><Icon name={s.icon} size={24} /></i>
+                  <strong>{s.name}</strong>
+                  <span>{s.text}</span>
+                  <Icon name="right" size={22} />
+                </span>
+              </a>
+            </Reveal>
           ))}
         </div>
       </div>

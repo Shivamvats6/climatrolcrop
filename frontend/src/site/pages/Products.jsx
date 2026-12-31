@@ -6,6 +6,9 @@ import { useUi } from '../lib/ui';
 import { Reveal } from '../lib/motion';
 import { catalog, emptyDetail } from '../data/catalog';
 
+// An odd number of products would leave a gap in the two-column grid, so the first card takes a full row.
+export const featureClass = (index, total) => (index === 0 && total % 2 ? 'pfeature' : '');
+
 export function ProductCard({ product }) {
   const { open, compare, toggleCompare } = useUi();
   const detail = catalog[product.id] || emptyDetail;
@@ -58,7 +61,7 @@ export default function Products() {
           </div>
           <p className="result-count" role="status">{list.length} {list.length === 1 ? 'product' : 'products'}</p>
           <div className="pgrid">
-            {list.map((p, i) => <Reveal key={p.id} delay={(i % 3) * 90}><ProductCard product={p} /></Reveal>)}
+            {list.map((p, i) => <Reveal key={p.id} delay={(i % 2) * 90} className={featureClass(i, list.length)}><ProductCard product={p} /></Reveal>)}
             {list.length ? (
               <Reveal className={`finder-tile span-${3 - (list.length % 3)} ${list.length % 2 ? '' : 'wide-md'}`} delay={90}>
                 <Rays />

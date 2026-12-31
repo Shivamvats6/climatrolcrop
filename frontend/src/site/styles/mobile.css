@@ -109,7 +109,6 @@
   .cx .swipe-card p { font-size: 14.5px; color: var(--soft); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
   .cx .statement-grid, .cx .amc-split, .cx .quote-grid, .cx .overview-grid, .cx .faq-grid, .cx .check-grid, .cx .story-grid, .cx .lead-post, .cx .sector-row, .cx .ft-cta > .wrap, .cx .process-grid { grid-template-columns: 1fr; }
-  .cx .statement-media { min-height: 300px; }
 
   .cx .process-media { display: none; }
   .cx .process-list li { min-height: 0; opacity: 1; flex-direction: column; align-items: flex-start; position: relative; padding: 0 0 36px 62px; }
@@ -119,14 +118,8 @@
   .cx .process-list .process-num { position: absolute; left: 0; top: -4px; width: 44px; height: 44px; margin: 0; }
   .cx .process-list li .process-num { background: var(--ice); border-color: var(--ice); color: var(--ink); }
   .cx .process-list p { font-size: 15.5px; margin-top: 8px; }
-  .cx .process-list img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--r-l); margin-top: 16px; }
 
-  .cx .panels { flex-direction: column; height: auto; }
   .cx .panel, .cx .panel.on { flex: none; height: 200px; }
-  .cx .panel-body { padding: 18px; gap: 8px; }
-  .cx .panel-body i { display: none; }
-  .cx .panel:not(.on) strong { writing-mode: horizontal-tb; rotate: none; }
-  .cx .panel-body > span { opacity: 1; max-height: none; min-width: 0; width: auto; }
 
   .cx .journal-grid { grid-template-columns: 1fr 1fr; }
   .cx .pgrid { grid-template-columns: 1fr 1fr; }

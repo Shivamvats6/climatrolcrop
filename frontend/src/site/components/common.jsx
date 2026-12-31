@@ -16,10 +16,26 @@ export function Button({ href, onClick, kind = 'primary', icon, children, type =
     : <button className={className} type={type} onClick={onClick} data-magnet="" {...rest}>{content}</button>;
 }
 
+// Shows a picture whole at its own proportions (kept within min–max), so nothing is cut off.
+// Where the box and the picture differ, a soft copy of the picture fills the gap instead of blank space.
+export function Fit({ src, alt = '', min = 1, max = 2.1, className = '' }) {
+  const [ratio, setRatio] = useState(null);
+  const read = (e) => {
+    const { naturalWidth: w, naturalHeight: h } = e.currentTarget;
+    if (w && h) setRatio(Math.min(max, Math.max(min, w / h)));
+  };
+  return (
+    <div className={`fit ${className}`} style={ratio ? { '--ar': ratio.toFixed(4) } : undefined}>
+      {ratio ? <span className="fit-back" aria-hidden="true" style={{ backgroundImage: `url("${src}")` }} /> : null}
+      <img src={src} alt={alt} loading="lazy" onLoad={read} />
+    </div>
+  );
+}
+
 // Cut-out equipment render from the product sprite, or the image chosen in the CMS.
 export function ProductArt({ product, className = '' }) {
   const custom = mediaUrl(product.mediaId);
-  if (custom) return <div className={`art art-photo ${className}`}><img src={custom} alt={product.name} loading="lazy" /></div>;
+  if (custom) return <Fit className={`art art-photo ${className}`} src={custom} alt={product.name} />;
   const i = product.idx || 0;
   return <div className={`art ${className}`} role="img" aria-label={`Illustrative ${product.name}`}><span style={{ backgroundImage: `url(${asset('products.webp')})`, backgroundPosition: `${((i % 4) * 100) / 3}% ${i > 3 ? 100 : 0}%` }} /></div>;
 }
@@ -27,7 +43,7 @@ export function ProductArt({ product, className = '' }) {
 // Journal covers: 0–3 pick a quadrant of the editorial sprite, otherwise a CMS image.
 export function Cover({ image, className = '' }) {
   const custom = mediaUrl(image);
-  if (custom) return <div className={`cover ${className}`}><img src={custom} alt="" loading="lazy" /></div>;
+  if (custom) return <div className={`cover cover-photo ${className}`}><Fit src={custom} /></div>;
   const i = Number(image) || 0;
   return <div className={`cover ${className}`} aria-hidden="true"><span style={{ backgroundImage: `url(${asset('editorial.webp')})`, backgroundPosition: `${(i % 2) * 100}% ${i > 1 ? 100 : 0}%` }} /></div>;
 }
@@ -81,7 +97,7 @@ export function PageHero({ title, text, image, crumbs = [], children }) {
           {text ? <p className="phero-text">{text}</p> : null}
           {children ? <div className="phero-actions">{children}</div> : null}
         </div>
-        {image ? <div className="phero-media">{typeof image === 'string' ? <img src={asset(image)} alt="" /> : image}</div> : null}
+        {image ? <div className="phero-media">{typeof image === 'string' ? <Fit src={asset(image)} min={1} max={1.9} /> : image}</div> : null}
       </div>
     </section>
   );

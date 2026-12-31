@@ -1,12 +1,12 @@
 import React from 'react';
 import Icon from '../components/Icon';
-import { Button, Head, PageHero } from '../components/common';
+import { Button, Head, PageHero, Fit } from '../components/common';
 import { ProcessStory } from '../components/blocks';
-import { ProductCard } from './Products';
+import { ProductCard, featureClass } from './Products';
 import NotFound from './NotFound';
 import { useCatalog, asset } from '../lib/data';
 import { useUi } from '../lib/ui';
-import { Parallax, Reveal } from '../lib/motion';
+import { Reveal } from '../lib/motion';
 import { sectors } from '../data/site';
 
 export function Industries() {
@@ -19,7 +19,7 @@ export function Industries() {
           {sectors.map((s) => (
             <article className="sector-row" key={s.id}>
               <Reveal variant="wipe" className="sector-media">
-                <Parallax amount={28}><img src={asset(s.image)} alt="" loading="lazy" /></Parallax>
+                <Fit src={asset(s.image)} min={1.2} max={1.8} />
               </Reveal>
               <Reveal variant="left" delay={100} className="sector-copy">
                 <i><Icon name={s.icon} size={28} /></i>
@@ -53,7 +53,7 @@ export function IndustryDetail({ id }) {
       <section className="sec">
         <div className="wrap">
           <Head title="Recommended equipment" text="A starting point. Capacity and configuration are confirmed after we understand the load and the site." />
-          <div className="pgrid">{list.map((p, i) => <Reveal key={p.id} delay={i * 90}><ProductCard product={p} /></Reveal>)}</div>
+          <div className="pgrid">{list.map((p, i) => <Reveal key={p.id} delay={(i % 2) * 90} className={featureClass(i, list.length)}><ProductCard product={p} /></Reveal>)}</div>
         </div>
       </section>
       <ProcessStory title="From first visit to maintenance" />

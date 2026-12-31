@@ -1,9 +1,9 @@
 import React from 'react';
 import Icon from '../components/Icon';
-import { Button, Head, PageHero } from '../components/common';
+import { Button, Head, PageHero, Fit } from '../components/common';
 import { ClientMarquee, Nameplate, ProcessStory } from '../components/blocks';
 import { asset } from '../lib/data';
-import { Parallax, Reveal, ScrollText } from '../lib/motion';
+import { Reveal, ScrollText } from '../lib/motion';
 import { company, principles } from '../data/site';
 
 export default function About() {
@@ -32,7 +32,7 @@ export default function About() {
         </div>
       </section>
       <div className="scene">
-        <Parallax amount={60}><img src={asset('photo-range-banner.webp')} alt="Climatrol commercial refrigeration range" loading="lazy" /></Parallax>
+        <Fit src={asset('photo-range-banner.webp')} alt="Climatrol commercial refrigeration range" min={1.2} max={2.6} />
       </div>
       <section className="sec">
         <div className="wrap">

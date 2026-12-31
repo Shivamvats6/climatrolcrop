@@ -1,11 +1,11 @@
 import React, { useEffect, useState } from 'react';
 import Icon from '../components/Icon';
-import { Button, Cover, Head, ProductArt, Rays } from '../components/common';
+import { Button, Cover, Fit, Head, ProductArt, Rays } from '../components/common';
 import { EnquiryForm } from '../components/forms';
 import { ProcessStory, ClientMarquee, Nameplate, SectorPanels, JournalCard } from '../components/blocks';
 import { useCatalog, asset } from '../lib/data';
 import { useUi } from '../lib/ui';
-import { Parallax, Reveal, ScrollText, SplitTitle, prefersCalm, useTween } from '../lib/motion';
+import { Reveal, ScrollText, SplitTitle, prefersCalm, useTween } from '../lib/motion';
 import { amcPlans, company, principles, zones } from '../data/site';
 import { catalog, emptyDetail } from '../data/catalog';
 
@@ -150,7 +150,7 @@ function Statement() {
         <ScrollText className="statement-text" text="We build custom refrigeration projects with insulated PUF panels, condensing units and rack systems for the food, pharmaceutical, chemical and cold-chain sectors, with particular attention to hot operating environments." />
         <div className="statement-grid">
           <Reveal variant="wipe" className="statement-media">
-            <Parallax amount={36}><img src={asset('photo-exhibition-booth.webp')} alt="Climatrol exhibition booth" loading="lazy" /></Parallax>
+            <Fit src={asset('photo-exhibition-booth.webp')} alt="Climatrol exhibition booth" />
           </Reveal>
           <ul className="principles">
             {principles.map((p, i) => (

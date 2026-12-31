@@ -4,6 +4,7 @@ import '@fontsource-variable/manrope';
 import './styles/site.css';
 import './styles/pages.css';
 import './styles/mobile.css';
+import './styles/cards.css';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import Overlays from './components/overlays';

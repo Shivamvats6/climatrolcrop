@@ -1,0 +1,165 @@
+/* Picture frames and product cards. Loaded last so these rules win on every screen size. */
+
+/* ---------- A picture shown whole ---------- */
+.cx .fit { position: relative; width: 100%; aspect-ratio: var(--ar, 2); overflow: hidden; background: var(--frost); isolation: isolate; }
+.cx .fit-back { position: absolute; inset: -28px; z-index: -1; background-position: center; background-size: cover; filter: blur(26px) saturate(1.15); opacity: .6; }
+.cx .fit > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; transition: scale .8s var(--ease); }
+.cx .art.art-photo { display: block; height: auto; padding: 0; }
+
+/* ---------- Product grid ---------- */
+.cx .pgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.cx .pgrid > .rv-plain { display: flex; }
+.cx .pgrid > .rv-plain > .pcard { flex: 1; }
+.cx .pgrid > .finder-tile, .cx .pgrid > .finder-tile.wide-md { grid-column: 1 / -1; min-height: 220px; }
+
+.cx .pcard { box-shadow: 0 1px 2px rgba(4, 25, 43, .05), 0 26px 50px -36px rgba(4, 25, 43, .42); }
+.cx .pcard:hover { box-shadow: var(--lift); }
+.cx .pcard-media { background: var(--frost); }
+.cx .pcard-media .art.art-photo { padding: 0; height: auto; }
+.cx .pcard:hover .art-photo > img { scale: 1.045; }
+.cx .pcard-media .temp-tag { left: auto; top: auto; right: 20px; bottom: -17px; z-index: 2; padding: 7px 16px; font-size: 13.5px; border: 1px solid var(--line); }
+.cx .pcard-body { padding: 28px 26px 24px; }
+/* Pictures of different shapes in one row: the picture area takes up the difference, so text and buttons stay level. */
+.cx .pgrid .pcard-media { display: flex; flex-direction: column; flex: 1 0 auto; }
+.cx .pgrid .pcard-media .art { flex: 1 0 auto; }
+.cx .pgrid .pcard-body { flex: 0 0 auto; }
+.cx .pcard h3 { font-size: clamp(23px, 2vw, 28px); }
+.cx .pcard-head { font-size: 15.5px; }
+.cx .pcard-body > p:not(.pcard-head) { font-size: 15.5px; -webkit-line-clamp: 2; }
+.cx .pcard-actions { display: grid; grid-template-columns: 1fr 1fr auto; padding-top: 22px; }
+.cx .pcard-actions .btn { justify-content: center; min-height: 48px; font-size: 15px; }
+.cx .pcard-actions .compare-check { min-height: 48px; margin-left: 0; }
+
+@media (min-width: 1024px) {
+  .cx .pgrid .pcard-media .art.art-photo { aspect-ratio: max(var(--ar, 2), 1.5); }
+  .cx .pgrid > .pfeature { grid-column: 1 / -1; }
+  .cx .pgrid > .pfeature .pcard-body { flex: 1; }
+  .cx .pfeature > .pcard { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); }
+  .cx .pfeature .pcard-media { display: flex; }
+  .cx .pgrid > .pfeature .pcard-media .art.art-photo { aspect-ratio: auto; height: 100%; min-height: clamp(300px, 29vw, 390px); }
+  .cx .pfeature .pcard-media .art:not(.art-photo) { height: 100%; min-height: 340px; }
+  .cx .pfeature .pcard-media .temp-tag { right: 18px; bottom: 18px; }
+  .cx .pfeature .pcard-body { justify-content: center; padding: 30px 32px; }
+  .cx .pfeature h3 { font-size: clamp(28px, 2.6vw, 36px); }
+  .cx .pfeature .pcard-body > p:not(.pcard-head) { -webkit-line-clamp: 4; }
+  .cx .pfeature .pcard-actions { margin-top: 0; }
+}
+
+/* ---------- Home: equipment showroom ---------- */
+.cx .show-desk { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); }
+.cx .show-view { display: flex; flex-direction: column; min-height: 0; background: #fff; border: 1px solid var(--line); box-shadow: 0 34px 60px -42px rgba(4, 25, 43, .45); }
+.cx .show-view > .art { flex: none; }
+.cx .show-view > .art.art-photo { height: auto; aspect-ratio: max(var(--ar, 2), 1.5); }
+.cx .show-view > .art:not(.art-photo) { height: 380px; background: var(--sprite); }
+.cx .show-info { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px 30px; padding: 28px 30px 30px; }
+.cx .show-info > .temp-tag { position: absolute; right: 24px; top: -17px; z-index: 2; padding: 7px 16px; border: 1px solid var(--line); }
+.cx .show-info > h3, .cx .show-info > p { grid-column: 1; }
+.cx .show-info > p { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.cx .show-actions { grid-column: 2; grid-row: 1 / span 2; flex-direction: column; align-items: stretch; margin: 0; }
+.cx .show-actions .btn { justify-content: center; }
+.cx .lead-post .show-actions { flex-direction: row; grid-column: auto; grid-row: auto; margin-top: 24px; }
+
+/* ---------- Product page, page headers, sectors and projects ---------- */
+.cx .pdetail-stage { padding: 0; overflow: hidden; }
+.cx .pdetail-stage .art.art-photo { height: auto; }
+.cx .pdetail-stage .temp-tag { left: auto; top: auto; right: 16px; bottom: 16px; z-index: 2; }
+.cx .phero-media > .fit { border-radius: var(--r-xl); box-shadow: 0 50px 80px -44px rgba(0, 0, 0, .75); }
+.cx .sector-media { height: auto; }
+.cx .sector-media > .fit { aspect-ratio: var(--ar, 1.5); border: 1px solid var(--line); border-radius: var(--r-xl); box-shadow: 0 34px 60px -44px rgba(4, 25, 43, .4); }
+.cx .stack-media > .fit { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; }
+
+/* ---------- Gallery: every picture fills its tile ---------- */
+.cx .gallery-grid { display: block; columns: 3; column-gap: 16px; }
+.cx .gallery-grid > .shot { display: block; break-inside: avoid; margin-bottom: 16px; }
+.cx .gallery-grid .shot button { height: auto; background: #fff; border: 1px solid var(--line); }
+.cx .gallery-grid .shot img { display: block; width: 100%; height: auto; min-height: 90px; }
+
+/* ---------- Small product thumbnails ---------- */
+.cx .finder-results .art.art-photo { width: 112px; height: 76px; aspect-ratio: auto; }
+.cx .compare-table .art.art-photo, .cx .choice .art.art-photo { aspect-ratio: 16 / 9; height: auto; border-radius: 12px; }
+.cx .mega-preview .art.art-photo { height: auto; margin-bottom: 16px; }
+
+/* ---------- Home: sector cards ---------- */
+.cx .sector-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.cx .sector-cards > * { display: flex; }
+.cx .sector-card { flex: 1; display: flex; flex-direction: column; overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: var(--r-xl); box-shadow: 0 1px 2px rgba(4, 25, 43, .05), 0 26px 50px -36px rgba(4, 25, 43, .42); transition: box-shadow .35s, translate .35s var(--ease); }
+.cx .sector-card:hover { translate: 0 -4px; box-shadow: var(--lift); }
+.cx .sector-card > .fit { flex: 1 0 auto; }
+.cx .sector-card:hover .fit > img { scale: 1.045; }
+.cx .sector-card-body { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; column-gap: 16px; padding: 20px 24px 22px; }
+.cx .sector-card-body > i { grid-row: 1 / span 2; align-self: start; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 17px; background: var(--frost); color: var(--deep); transition: background-color .3s, color .3s; }
+.cx .sector-card:hover .sector-card-body > i { background: var(--deep); color: #fff; }
+.cx .sector-card-body > strong { grid-column: 2; font-size: 22px; font-weight: 700; line-height: 1.25; }
+.cx .sector-card-body > span { grid-column: 2; margin-top: 4px; font-size: 15px; color: var(--soft); }
+.cx .sector-card-body > svg { grid-column: 3; grid-row: 1 / span 2; color: var(--deep); }
+
+/* ---------- Project steps, home photo and wide scenes ---------- */
+.cx .process-media { height: auto; }
+.cx .process-frame { height: auto; aspect-ratio: 3 / 2; }
+.cx .process-frame > .fit { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; background: var(--ink-2); opacity: 0; transition: opacity .8s ease; }
+.cx .process-frame > .fit.on { opacity: 1; }
+.cx .process-list .process-shot { display: none; }
+.cx .statement-grid { align-items: center; }
+.cx .statement-media { position: relative; }
+.cx .statement-media > .fit { border-radius: var(--r-xl); box-shadow: 0 34px 60px -44px rgba(4, 25, 43, .45); }
+.cx .scene { height: auto; overflow: visible; }
+.cx .scene > .fit { max-width: 1440px; max-height: min(640px, 72vh); margin-inline: auto; aspect-ratio: var(--ar, 2.4); }
+
+/* ---------- Journal cards ---------- */
+.cx .post-card { overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: var(--r-xl); box-shadow: 0 1px 2px rgba(4, 25, 43, .05), 0 26px 50px -36px rgba(4, 25, 43, .42); transition: box-shadow .35s; }
+.cx .post-card:hover { box-shadow: var(--lift); }
+.cx .post-card .cover { border-radius: 0; }
+.cx .post-card > a > :not(.cover) { margin-inline: 22px; }
+.cx .post-card > a > :last-child { margin-bottom: 22px; }
+.cx .cover > .fit { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; }
+.cx .cover.cover-photo { aspect-ratio: 16 / 9; }
+.cx .article-cover.cover-photo { aspect-ratio: auto; }
+.cx .article-cover.cover-photo > .fit { position: relative; height: auto; aspect-ratio: var(--ar, 1.78); }
+.cx a:hover .cover .fit > img { scale: 1.05; }
+
+@media (min-width: 641px) and (max-width: 1023px) {
+  /* Three posts in two columns: the last one takes the whole row instead of sitting alone. */
+  .cx .journal-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .cx .journal-grid > :last-child:nth-child(odd) .post-card > a { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; }
+  .cx .journal-grid > :last-child:nth-child(odd) .cover { grid-column: 1; grid-row: 1 / -1; aspect-ratio: auto; min-height: 300px; }
+  .cx .journal-grid > :last-child:nth-child(odd) .post-card > a > :not(.cover) { grid-column: 2; }
+}
+
+/* ---------- Tablets and phones ---------- */
+@media (max-width: 1180px) {
+  .cx .gallery-grid { columns: 2; }
+  .cx .show-info { grid-template-columns: minmax(0, 1fr); }
+  .cx .show-actions { grid-column: 1; grid-row: auto; flex-direction: row; }
+}
+@media (max-width: 1023px) {
+  .cx .sector-cards { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .cx .sector-card-body { padding: 16px 18px 18px; column-gap: 14px; }
+  .cx .process-list .process-shot { display: block; margin-top: 16px; border-radius: var(--r-l); }
+  .cx .pgrid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .cx .pdetail-stage .art.art-photo { height: auto; }
+  .cx .swipe-card { flex: 0 0 min(88%, 700px); gap: 0; padding: 0 0 22px; overflow: hidden; background: #fff; border: 1px solid var(--line); box-shadow: 0 24px 40px -32px rgba(4, 25, 43, .45); }
+  .cx .swipe-card .art.art-photo { height: auto; flex: 1 0 auto; aspect-ratio: max(var(--ar, 2), 1.5); }
+  .cx .swipe-card .art:not(.art-photo) { height: 240px; background: var(--sprite); }
+  .cx .swipe-card > :not(.art) { margin-inline: 20px; }
+  .cx .swipe-card > .temp-tag { position: relative; z-index: 2; align-self: flex-end; margin-top: -17px; padding: 7px 16px; border: 1px solid var(--line); }
+  .cx .swipe-card h3 { margin-top: 10px; font-size: 24px; }
+  .cx .swipe-card p { margin-top: 6px; }
+  .cx .stack-media { height: auto; }
+  .cx .stack-media > .fit { position: relative; height: auto; aspect-ratio: max(var(--ar, 1.5), 1.25); }
+}
+@media (max-width: 1023px) {
+  /* On touch screens the caption sits under the picture instead of covering it. */
+  .cx .gallery-grid .shot button { border-radius: 18px; }
+  .cx .gallery-grid .shot button > span { position: static; display: block; padding: 10px 12px 12px; background: #fff; color: var(--ink); text-align: left; }
+  .cx .gallery-grid .shot strong { font-size: 13.5px; }
+}
+@media (max-width: 767px) {
+  .cx .gallery-grid { columns: 2; column-gap: 10px; }
+  .cx .gallery-grid > .shot { margin-bottom: 10px; }
+}
+@media (max-width: 440px) {
+  .cx .pcard-body { padding: 26px 18px 20px; }
+  .cx .pcard-actions .btn { padding-inline: 10px; }
+  .cx .pcard-actions .compare-check { width: 48px; justify-content: center; padding: 0; }
+  .cx .pcard-actions .compare-check > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
