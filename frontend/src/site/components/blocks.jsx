@@ -80,7 +80,7 @@ export function SectorPanels() {
           {sectors.map((s, i) => (
             <Reveal key={s.id} delay={(i % 2) * 90}>
               <a href={`#/industry/${s.id}`} className="sector-card">
-                <Fit src={asset(s.image)} min={1.4} max={2} />
+                <Fit src={asset(s.image)} min={1.25} max={2.6} />
                 <span className="sector-card-body">
                   <i><Icon name={s.icon} size={24} /></i>
                   <strong>{s.name}</strong>

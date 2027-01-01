@@ -14,7 +14,7 @@ export default function Amc() {
   };
   return (
     <>
-      <PageHero title="Annual maintenance contracts" text="Regular inspections, operating records and breakdown support, including eligible equipment we did not supply." image="photo-engineering-wide.webp" crumbs={[['Services', '#/services'], ['AMC']]}>
+      <PageHero title="Annual maintenance contracts" text="Regular inspections, operating records and breakdown support, including eligible equipment we did not supply." image="photo-engineering.webp" crumbs={[['Services', '#/services'], ['AMC']]}>
         <Button kind="light" onClick={() => choose('')} icon="right">Request an AMC quote</Button>
       </PageHero>
 

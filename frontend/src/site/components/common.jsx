@@ -18,7 +18,7 @@ export function Button({ href, onClick, kind = 'primary', icon, children, type =
 
 // Shows a picture whole at its own proportions (kept within min–max), so nothing is cut off.
 // Where the box and the picture differ, a soft copy of the picture fills the gap instead of blank space.
-export function Fit({ src, alt = '', min = 1, max = 2.1, className = '' }) {
+export function Fit({ src, alt = '', min = 1, max = 2.6, className = '' }) {
   const [ratio, setRatio] = useState(null);
   const read = (e) => {
     const { naturalWidth: w, naturalHeight: h } = e.currentTarget;
@@ -83,9 +83,26 @@ export function Head({ title, text, children, light = false }) {
   );
 }
 
-export function PageHero({ title, text, image, crumbs = [], children }) {
+// Banner picture: fills the right side and melts into the dark background behind the words.
+function Banner({ src, alt, tag }) {
+  const [ratio, setRatio] = useState(null);
+  const read = (e) => {
+    const { naturalWidth: w, naturalHeight: h } = e.currentTarget;
+    if (w && h) setRatio(Math.min(2.6, Math.max(0.75, w / h)));
+  };
   return (
-    <section className="phero">
+    <div className={`phero-bleed ${ratio && ratio < 1.45 ? 'is-tall' : ''}`} style={ratio ? { '--ar': ratio.toFixed(4) } : undefined}>
+      <span className="phero-back" aria-hidden="true" style={{ backgroundImage: `url("${src}")` }} />
+      <img className="phero-shot" src={src} alt={alt} onLoad={read} />
+      {tag ? <span className="temp-tag phero-tag">{tag}</span> : null}
+    </div>
+  );
+}
+
+export function PageHero({ title, text, image, photo, tag, crumbs = [], children }) {
+  const src = photo || (typeof image === 'string' ? asset(image) : null);
+  return (
+    <section className={`phero ${src ? 'phero-split' : ''}`}>
       <Rays className="phero-rays" />
       <div className="wrap phero-grid">
         <div className="phero-copy">
@@ -97,8 +114,9 @@ export function PageHero({ title, text, image, crumbs = [], children }) {
           {text ? <p className="phero-text">{text}</p> : null}
           {children ? <div className="phero-actions">{children}</div> : null}
         </div>
-        {image ? <div className="phero-media">{typeof image === 'string' ? <Fit src={asset(image)} min={1} max={1.9} /> : image}</div> : null}
+        {!src && image ? <div className="phero-media">{image}</div> : null}
       </div>
+      {src ? <Banner key={src} src={src} alt={title} tag={tag} /> : null}
     </section>
   );
 }

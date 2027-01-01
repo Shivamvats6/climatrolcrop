@@ -3,7 +3,7 @@ import Icon from '../components/Icon';
 import { Accordion, Button, Head, PageHero, ProductArt, Fit } from '../components/common';
 import { ProductCard, featureClass } from './Products';
 import NotFound from './NotFound';
-import { useCatalog, asset } from '../lib/data';
+import { useCatalog, asset, mediaUrl } from '../lib/data';
 import { useUi } from '../lib/ui';
 import { Reveal, prefersCalm, useScrollFrame } from '../lib/motion';
 import { catalog, emptyDetail, pickModel } from '../data/catalog';
@@ -92,6 +92,7 @@ export default function ProductDetail({ id }) {
   const product = products.find((p) => p.id === id);
   if (!product) return ready ? <NotFound /> : <div className="loading" role="status">Loading product</div>;
   const detail = catalog[product.id] || emptyDetail;
+  const photo = mediaUrl(product.mediaId);
   const related = products.filter((p) => p.id !== id).sort((a, b) => (b.application === product.application) - (a.application === product.application)).slice(0, 3);
   const sections = [['overview', 'Overview'], detail.specs.length && ['specs', 'Specifications'], detail.tables.length && ['models', 'Models'], detail.applications.length && ['uses', 'Applications']].filter(Boolean);
 
@@ -105,7 +106,7 @@ export default function ProductDetail({ id }) {
 
   return (
     <div className="pdetail">
-      <PageHero title={product.name} text={product.desc} crumbs={[['Products', '#/products'], [product.name]]} image={<div className="pdetail-stage" data-tilt=""><ProductArt product={product} /><span className="temp-tag">{detail.temp}</span></div>}>
+      <PageHero title={product.name} text={product.desc} crumbs={[['Products', '#/products'], [product.name]]} photo={photo} tag={detail.temp} image={photo ? null : <div className="pdetail-stage" data-tilt=""><ProductArt product={product} /><span className="temp-tag">{detail.temp}</span></div>}>
         <Button kind="light" onClick={() => open('quote', { product: product.name })} icon="right">Get a quote</Button>
         <button type="button" className={`icon-btn ${compare.includes(id) ? 'on' : ''}`} aria-pressed={compare.includes(id)} onClick={() => toggleCompare(id)}><Icon name="compare" size={20} /><span>Compare</span></button>
         <button type="button" className="icon-btn" onClick={share}><Icon name="share" size={20} /><span>Share</span></button>

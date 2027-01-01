@@ -13,7 +13,7 @@ export default function Services() {
   const [open, setOpen] = useState(0);
   return (
     <>
-      <PageHero title="Engineering, installation and support" text="We help with equipment selection, installation, commissioning and maintenance, so one team is answerable for the whole system." image="photo-engineering-wide.webp" crumbs={[['Services']]}>
+      <PageHero title="Engineering, installation and support" text="We help with equipment selection, installation, commissioning and maintenance, so one team is answerable for the whole system." image="photo-engineering.webp" crumbs={[['Services']]}>
         <Button kind="light" onClick={requestForm} icon="right">Request service</Button>
         <Button kind="ghost" href={company.phoneHref} icon="phone">Call {company.phone}</Button>
       </PageHero>
