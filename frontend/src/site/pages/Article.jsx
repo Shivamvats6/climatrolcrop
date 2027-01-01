@@ -49,7 +49,7 @@ export default function Article({ id }) {
       <header className="article-head">
         <Rays className="phero-rays" />
         <div className="wrap narrow">
-          <nav className="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><Icon name="right" size={14} /><a href="#/blog">Journal</a></nav>
+          <nav className="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><Icon name="right" size={14} /><a href="#/blog">Blog</a></nav>
           <div className="post-meta"><span>{post.category}</span><span>{post.minutes || 4} min read</span>{post.date ? <time dateTime={post.date}>{postDate(post.date)}</time> : null}</div>
           <SplitTitle as="h1" text={post.title} />
           <p>{post.desc}</p>

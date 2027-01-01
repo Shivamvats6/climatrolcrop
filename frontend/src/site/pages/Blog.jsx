@@ -23,7 +23,7 @@ export default function Blog() {
 
   return (
     <>
-      <PageHero title="The refrigeration journal" text="Planning, maintenance and energy-efficient operation under Indian working conditions." crumbs={[['Journal']]} />
+      <PageHero title="The refrigeration blog" text="Planning, maintenance and energy-efficient operation under Indian working conditions." crumbs={[['Blog']]} />
       <section className="sec">
         <div className="wrap">
           <div className="filters">

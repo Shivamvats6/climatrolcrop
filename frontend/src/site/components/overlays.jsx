@@ -12,7 +12,7 @@ import { company, sectors } from '../data/site';
 const apps = [
   ['Home', '#/', 'home'], ['Products', '#/products', 'grid'], ['Industries', '#/industries', 'landmark'], ['Services', '#/services', 'wrench'],
   ['AMC plans', '#/amc', 'calendar'], ['Projects', '#/projects', 'clipboard'], ['Gallery', '#/gallery', 'image'], ['Careers', '#/careers', 'briefcase'],
-  ['Journal', '#/blog', 'book'], ['About', '#/about', 'factory'], ['Contact', '#/contact', 'pin'],
+  ['Blog', '#/blog', 'book'], ['About', '#/about', 'factory'], ['Contact', '#/contact', 'pin'],
 ];
 
 function MenuSheet({ close }) {
@@ -51,7 +51,7 @@ function SearchSheet({ close }) {
     ...products.map((p) => ({ title: p.name, sub: p.tag, href: `#/product/${p.id}`, icon: 'box', text: `${p.desc} ${p.features.join(' ')}` })),
     ...products.flatMap((p) => (catalog[p.id]?.tables || []).flatMap((t) => t.rows.map((r) => ({ title: String(r[0]), sub: `${p.name}: ${t.title}`, href: `#/product/${p.id}`, icon: 'ruler', model: true, text: p.name })))),
     ...pages.map(([title, href, sub]) => ({ title, href, sub, icon: 'external', text: '' })),
-    ...blogs.map((b) => ({ title: b.title, sub: 'Journal', href: `#/article/${b.id}`, icon: 'book', text: b.desc })),
+    ...blogs.map((b) => ({ title: b.title, sub: 'Blog', href: `#/article/${b.id}`, icon: 'book', text: b.desc })),
   ], [products, blogs]);
   const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
   const found = records.filter((r) => (terms.length ? terms.every((t) => `${r.title} ${r.sub} ${r.text}`.toLowerCase().includes(t)) : !r.model)).slice(0, 12);

@@ -39,7 +39,7 @@ const pages = {
   projects: [Projects, 'Projects', 'Projects and Installations', 'Cold rooms, institutional drinking water and healthcare refrigeration installations.'],
   gallery: [Gallery, 'Gallery', 'Gallery', 'Equipment, installation and service images from Climatrol.'],
   careers: [Careers, 'Careers', 'Careers', 'Engineering, service, sales and production roles in commercial refrigeration.'],
-  blog: [Blog, 'Journal', 'Refrigeration Journal', 'Advice on cold-room sizing, maintenance and energy-efficient refrigeration.'],
+  blog: [Blog, 'Blog', 'Refrigeration Blog', 'Advice on cold-room sizing, maintenance and energy-efficient refrigeration.'],
   contact: [Contact, 'Contact', 'Contact Us', `Call ${company.phone} or send your requirement for a quotation.`],
 };
 
@@ -51,7 +51,7 @@ function resolve(path, catalog) {
   }
   if (section === 'article' && id) {
     const b = catalog.blogs.find((x) => x.id === id);
-    return { Page: Article, id, title: 'Journal', head: b?.title || 'Journal', description: b?.desc };
+    return { Page: Article, id, title: 'Blog', head: b?.title || 'Blog', description: b?.desc };
   }
   if (section === 'industry' && id) {
     const s = sectors.find((x) => x.id === id);

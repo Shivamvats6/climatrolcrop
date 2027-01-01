@@ -11,7 +11,7 @@ const items = [
   { id: 'industries', label: 'Industries', href: '#/industries', match: ['/industries', '/industry'] },
   { id: 'services', label: 'Services', href: '#/services', match: ['/services', '/amc'], menu: [['Services', '#/services', 'wrench', 'Assessment, installation, repair and spares'], ['Annual maintenance', '#/amc', 'calendar', 'Plans, inspection scope and response times']] },
   { id: 'company', label: 'Company', href: '#/about', match: ['/about', '/projects', '/gallery', '/careers', '/career'], menu: [['About us', '#/about', 'factory', 'What we make and how we work'], ['Projects', '#/projects', 'clipboard', 'Installation capabilities'], ['Gallery', '#/gallery', 'image', 'Equipment, installation and service'], ['Careers', '#/careers', 'briefcase', 'Open positions and graduate programme']] },
-  { id: 'blog', label: 'Journal', href: '#/blog', match: ['/blog', '/article'] },
+  { id: 'blog', label: 'Blog', href: '#/blog', match: ['/blog', '/article'] },
   { id: 'contact', label: 'Contact', href: '#/contact', match: ['/contact'] },
 ];
 

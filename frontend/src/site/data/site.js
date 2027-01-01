@@ -43,7 +43,7 @@ export const zones = [
 export const processSteps = [
   { title: 'Site assessment', text: 'We look at the thermal load, product volume, how the equipment will be used and the heat around the site.', image: 'photo-cold-room-modular-wide.webp' },
   { title: 'Engineering and sizing', text: 'Equipment and layout are chosen for the actual load. Floor area alone does not decide capacity.', image: 'photo-range-collage.webp' },
-  { title: 'Fabrication and testing', text: 'Design, fabrication, panel foaming and testing happen in our own production setup, with documented pre-dispatch tests.', image: 'photo-engineering.webp' },
+  { title: 'Fabrication and testing', text: 'Design, fabrication, panel foaming and testing happen in our own production setup, with documented pre-dispatch tests.', image: 'photo-fabrication-testing.webp' },
   { title: 'Installation and commissioning', text: 'Insulated panels, refrigeration piping, electricals and controls are assembled on site, then start-up tested.', image: 'photo-cold-room-system.webp' },
   { title: 'Maintenance', text: 'Scheduled servicing, breakdown support and annual maintenance contracts keep the system running.', image: 'photo-exhibition-booth.webp' },
 ];

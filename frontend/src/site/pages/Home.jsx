@@ -199,7 +199,7 @@ function Journal() {
   return (
     <section className="sec journal">
       <div className="wrap">
-        <Head title="Practical refrigeration advice"><Button kind="outline" href="#/blog" icon="right">Read the journal</Button></Head>
+        <Head title="Practical refrigeration advice"><Button kind="outline" href="#/blog" icon="right">Read the blog</Button></Head>
         <div className="journal-grid">
           {blogs.slice(0, 3).map((b, i) => <Reveal key={b.id} delay={i * 90}><JournalCard post={b} /></Reveal>)}
         </div>

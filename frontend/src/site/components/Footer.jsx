@@ -50,7 +50,7 @@ export default function Footer({ cta = true }) {
           {products.map((p) => <a key={p.id} href={`#/product/${p.id}`}>{p.name}</a>)}
         </Column>
         <Column title="Company">
-          <a href="#/about">About us</a><a href="#/projects">Projects</a><a href="#/gallery">Gallery</a><a href="#/careers">Careers</a><a href="#/blog">Journal</a><a href="#/contact">Contact</a>
+          <a href="#/about">About us</a><a href="#/projects">Projects</a><a href="#/gallery">Gallery</a><a href="#/careers">Careers</a><a href="#/blog">Blog</a><a href="#/contact">Contact</a>
         </Column>
         <Column title="Services">
           <a href="#/services">Site assessment</a><a href="#/services">Installation</a><a href="#/services">Repair and spares</a><a href="#/amc">Annual maintenance</a>
