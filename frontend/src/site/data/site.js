@@ -41,20 +41,20 @@ export const zones = [
 ];
 
 export const processSteps = [
-  { title: 'Site assessment', text: 'We look at the thermal load, product volume, how the equipment will be used and the heat around the site.', image: 'photo-cold-room-modular-wide.webp' },
-  { title: 'Engineering and sizing', text: 'Equipment and layout are chosen for the actual load. Floor area alone does not decide capacity.', image: 'photo-range-collage.webp' },
+  { title: 'Site assessment', text: 'We look at the thermal load, product volume, how the equipment will be used and the heat around the site.', image: 'process-site-assessment.webp' },
+  { title: 'Engineering and sizing', text: 'Equipment and layout are chosen for the actual load. Floor area alone does not decide capacity.', image: 'process-engineering-sizing.webp' },
   { title: 'Fabrication and testing', text: 'Design, fabrication, panel foaming and testing happen in our own production setup, with documented pre-dispatch tests.', image: 'photo-fabrication-testing.webp' },
-  { title: 'Installation and commissioning', text: 'Insulated panels, refrigeration piping, electricals and controls are assembled on site, then start-up tested.', image: 'photo-cold-room-system.webp' },
-  { title: 'Maintenance', text: 'Scheduled servicing, breakdown support and annual maintenance contracts keep the system running.', image: 'photo-exhibition-booth.webp' },
+  { title: 'Installation and commissioning', text: 'Insulated panels, refrigeration piping, electricals and controls are assembled on site, then start-up tested.', image: 'process-installation.webp' },
+  { title: 'Maintenance', text: 'Scheduled servicing, breakdown support and annual maintenance contracts keep the system running.', image: 'process-maintenance.webp' },
 ];
 
 export const sectors = [
-  { id: 'government', name: 'Government', icon: 'landmark', image: 'photo-exhibition-visitors.webp', text: 'Drinking water and refrigeration equipment for public offices, stations and civic facilities.', products: ['water-coolers', 'ro-uv-water-coolers', 'mortuary-systems'] },
-  { id: 'manufacturing', name: 'Manufacturing', icon: 'factory', image: 'photo-range-collage.webp', text: 'Chilled drinking water for shop floors and canteens, and cold storage that supports production.', products: ['water-coolers', 'ro-uv-water-coolers', 'cold-rooms'] },
-  { id: 'healthcare', name: 'Healthcare', icon: 'health', image: 'photo-cold-room-modular-wide.webp', text: 'Controlled-temperature storage for hospitals, medical colleges and forensic facilities.', products: ['mortuary-systems', 'cold-rooms', 'water-coolers'] },
-  { id: 'education', name: 'Education', icon: 'cap', image: 'photo-ro-uv-150-wide.webp', text: 'Chilled and purified drinking water for schools, colleges and campuses.', products: ['water-coolers', 'ro-uv-water-coolers', 'water-dispensers'] },
-  { id: 'defence', name: 'Defence', icon: 'shield', image: 'photo-cold-room-system.webp', text: 'Refrigeration and drinking-water equipment for demanding defence establishments.', products: ['cold-rooms', 'deep-freezers', 'water-coolers'] },
-  { id: 'hospitality', name: 'Hospitality', icon: 'utensils', image: 'photo-visi-retail.webp', text: 'Cold rooms, freezers and display cooling for hotels, restaurants and food retail.', products: ['cold-rooms', 'deep-freezers', 'visi-coolers'] },
+  { id: 'government', name: 'Government', icon: 'landmark', image: 'sector-government.webp', text: 'Drinking water and refrigeration equipment for public offices, stations and civic facilities.', products: ['water-coolers', 'ro-uv-water-coolers', 'mortuary-systems'] },
+  { id: 'manufacturing', name: 'Manufacturing', icon: 'factory', image: 'sector-manufacturing.webp', text: 'Chilled drinking water for shop floors and canteens, and cold storage that supports production.', products: ['water-coolers', 'ro-uv-water-coolers', 'cold-rooms'] },
+  { id: 'healthcare', name: 'Healthcare', icon: 'health', image: 'sector-healthcare.webp', text: 'Controlled-temperature storage for hospitals, medical colleges and forensic facilities.', products: ['mortuary-systems', 'cold-rooms', 'water-coolers'] },
+  { id: 'education', name: 'Education', icon: 'cap', image: 'sector-education.webp', text: 'Chilled and purified drinking water for schools, colleges and campuses.', products: ['water-coolers', 'ro-uv-water-coolers', 'water-dispensers'] },
+  { id: 'defence', name: 'Defence', icon: 'shield', image: 'sector-defence.webp', text: 'Refrigeration and drinking-water equipment for demanding defence establishments.', products: ['cold-rooms', 'deep-freezers', 'water-coolers'] },
+  { id: 'hospitality', name: 'Hospitality', icon: 'utensils', image: 'sector-hospitality.webp', text: 'Cold rooms, freezers and display cooling for hotels, restaurants and food retail.', products: ['cold-rooms', 'deep-freezers', 'visi-coolers'] },
 ];
 
 export const principles = [
